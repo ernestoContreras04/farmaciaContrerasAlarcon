@@ -1,26 +1,59 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand-primary: #A4CC94;
+  --color-brand-secondary: #67865B;
+  --color-brand-text: #838383;
+  --color-brand-navy: #132354;
+  --color-brand-dark: #0D1B3E;
+  --color-brand-light: #F5F5F5;
+  --font-sans: 'Plus Jakarta Sans', var(--font-geist-sans), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-brand-text);
+  font-family: var(--font-sans);
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+@keyframes snap-marquee {
+  0%, 10% { transform: translateX(0); }
+  16.66%, 26.66% { transform: translateX(calc(-1 * var(--card-step))); }
+  33.33%, 43.33% { transform: translateX(calc(-2 * var(--card-step))); }
+  50%, 60% { transform: translateX(calc(-3 * var(--card-step))); }
+  66.66%, 76.66% { transform: translateX(calc(-4 * var(--card-step))); }
+  83.33%, 93.33% { transform: translateX(calc(-5 * var(--card-step))); }
+  100% { transform: translateX(calc(-6 * var(--card-step))); }
+}
+
+.carousel-viewport {
+  --card-width: 320px;
+  --card-gap: 1.5rem; /* gap-6 is 24px */
+  --card-step: calc(var(--card-width) + var(--card-gap));
+  width: var(--card-width);
+  margin: 0 auto;
+}
+@media (min-width: 768px) {
+  .carousel-viewport {
+    --card-width: 350px;
+    width: calc((var(--card-width) * 2) + var(--card-gap));
+  }
+}
+@media (min-width: 1280px) {
+  .carousel-viewport {
+    --card-width: 400px;
+    width: calc((var(--card-width) * 3) + (var(--card-gap) * 2));
+  }
+}
+
+.animate-snap-marquee {
+  animation: snap-marquee 30s ease-in-out infinite;
 }
