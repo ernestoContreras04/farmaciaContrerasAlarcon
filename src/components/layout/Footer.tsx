@@ -1,81 +1,87 @@
 import Link from 'next/link';
+import Image from 'next/image';
+import Picto from '@/components/ui/Picto';
+
+const LEGAL = [
+  { href: '/aviso-legal', label: 'Aviso legal' },
+  { href: '/privacidad', label: 'Política de privacidad' },
+  { href: '/cookies', label: 'Política de cookies' },
+  { href: '/accesibilidad', label: 'Declaración de accesibilidad' },
+];
 
 export default function Footer() {
   return (
-    <footer className="relative text-white flex flex-col">
-      <div 
-        className="relative pt-24 pb-16 bg-cover bg-center"
-        style={{ backgroundImage: 'url("https://farmaciacontrerasalarcon.com/wp-content/uploads/2026/04/img_7-scaled.jpg")' }}
-      >
-        {/* Green Overlay */}
-        <div className="absolute inset-0 bg-[#729c62]/90"></div>
-        
-        <div className="container relative z-10 mx-auto px-4 lg:px-16">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
-            
-            {/* Column 1: Intro & Social */}
-            <div>
-              <p className="text-[17px] leading-relaxed mb-6 font-medium">
-                Tu farmacia de confianza en Argüelles. Atención cercana, personalizada y experta para toda la familia desde el corazón del barrio.
-              </p>
-              <a href="https://instagram.com/farmacontrerasalarcon" target="_blank" className="inline-flex items-center justify-center w-12 h-12 bg-white rounded-full text-[#729c62] hover:bg-gray-100 transition-colors shadow-lg">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" className="w-6 h-6">
-                  <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
-                </svg>
+    <footer className="carton-deep on-carton relative">
+      {/* die-cut edge of the box flap */}
+      <div aria-hidden="true" className="perf-x text-mint/40" />
+      <div className="mx-auto grid max-w-[90rem] gap-12 px-4 py-16 md:px-8 md:py-20 lg:grid-cols-12">
+        <div className="lg:col-span-5">
+          <span className="inline-block rounded-xl bg-white p-2.5">
+            <Image
+              src="/logo-farmacia-recorte.webp"
+              alt="Farmacia Contreras Alarcón"
+              width={224}
+              height={198}
+              className="h-24 w-auto"
+            />
+          </span>
+          <p className="mt-6 max-w-[38ch] text-mint">
+            Tu farmacia de confianza en Argüelles. Atención cercana, personalizada y experta para toda la familia.
+          </p>
+          <Link href="/catalogo" className="btn-signal mt-8">
+            Haz tu pedido
+            <Picto name="flecha" className="h-5 w-5" strokeWidth={2.25} />
+          </Link>
+        </div>
+
+        <div className="lg:col-span-4">
+          <h2 className="text-3xl text-white">Contacto</h2>
+          <ul className="mt-5 space-y-1 text-mint">
+            <li>C. de Sta. Cruz de Marcenado, 30, 28015 Madrid</li>
+            <li>
+              <a href="tel:+34915597857" className="inline-flex min-h-11 items-center text-white">
+                <span className="link-draw">(+34) 915 59 78 57</span>
               </a>
-            </div>
-
-            {/* Column 2: Contacto */}
-            <div>
-              <h4 className="font-bold text-xl mb-6">Contacto</h4>
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <div className="w-[18px] h-[18px] shrink-0 text-[#6ce882] mt-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" fill="currentColor"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z" /></svg>
-                  </div>
-                  <p className="text-[15px]">C. de Sta. Cruz de Marcenado, 30, Centro, 28015 Madrid</p>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-[18px] h-[18px] shrink-0 text-[#6ce882]">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M493.4 24.6l-104-24c-11.3-2.6-22.9 3.3-27.5 13.9l-48 112c-4.2 9.8-1.4 21.3 6.9 28l60.6 49.6c-36 76.7-98.9 140.5-177.2 177.2l-49.6-60.6c-6.8-8.3-18.2-11.1-28-6.9l-112 48C3.9 366.5-2 378.1.6 389.4l24 104C27.1 504.2 36.7 512 48 512c256.1 0 464-207.5 464-464 0-11.2-7.7-20.9-18.6-23.4z" /></svg>
-                  </div>
-                  <p className="text-[15px]">(+34) 915 59 78 57</p>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-[18px] h-[18px] shrink-0 text-[#6ce882]">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z" /></svg>
-                  </div>
-                  <p className="text-[15px]">farmaciacontrerasalarcon@gmail.com</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <div className="w-[18px] h-[18px] shrink-0 text-[#6ce882] mt-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor"><path d="M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z" /></svg>
-                  </div>
-                  <p className="text-[15px]">Lun–Vie: 9:00–21:00<br/>Sábado: 09:30–14:00</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Column 3: Legal */}
-            <div>
-              <h4 className="font-bold text-xl mb-6">Legal</h4>
-              <ul className="space-y-4 text-[15px]">
-                <li><Link href="/aviso-legal" className="hover:text-[#6ce882] transition-colors">Aviso Legal</Link></li>
-                <li><Link href="/privacidad" className="hover:text-[#6ce882] transition-colors">Política de Privacidad</Link></li>
-                <li><Link href="/cookies" className="hover:text-[#6ce882] transition-colors">Política de Cookies</Link></li>
-                <li><Link href="/accesibilidad" className="hover:text-[#6ce882] transition-colors">Declaración de Accesibilidad</Link></li>
-              </ul>
-            </div>
-
-          </div>
+            </li>
+            <li>
+              <a href="mailto:farmaciacontrerasalarcon@gmail.com" className="inline-flex min-h-11 items-center text-white">
+                <span className="link-draw break-all">farmaciacontrerasalarcon@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://instagram.com/farmacontrerasalarcon"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 text-white"
+              >
+                <Picto name="instagram" className="h-6 w-6" />
+                <span className="link-draw">@farmacontrerasalarcon</span>
+              </a>
+            </li>
+          </ul>
+          <p className="stamp mt-6 text-[1.05rem] text-foil-hi">
+            L–V 09:00–21:00 · Sáb 09:30–14:00
+          </p>
         </div>
+
+        <nav aria-label="Legal" className="lg:col-span-3">
+          <h2 className="text-3xl text-white">Legal</h2>
+          <ul className="mt-5 space-y-1">
+            {LEGAL.map(l => (
+              <li key={l.href}>
+                <Link href={l.href} className="inline-flex min-h-11 items-center text-mint hover:text-white">
+                  <span className="link-draw">{l.label}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
-      
-      {/* Bottom copyright in dark blue */}
-      <div className="bg-brand-dark py-6">
-        <div className="container mx-auto px-4 lg:px-16 flex justify-center text-sm opacity-90 text-center">
-          <p>© {new Date().getFullYear()} Farmacia Contreras Alarcón · Todos los derechos reservados.</p>
-        </div>
+      <div className="border-t border-dashed border-white/20">
+        <p className="mx-auto max-w-[90rem] px-4 py-6 text-sm text-mint md:px-8">
+          © {new Date().getFullYear()} Farmacia Contreras Alarcón · Todos los derechos reservados.
+        </p>
       </div>
     </footer>
   );

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useSyncExternalStore } from 'react';
 
 export interface Product {
   nombre: string;
@@ -29,30 +29,40 @@ interface CartContextType {
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
+// The cart lives in localStorage; React reads it through useSyncExternalStore.
+const EMPTY_CART: CartItem[] = [];
+let cartCache: CartItem[] | null = null;
+const listeners = new Set<() => void>();
+
+function readCart(): CartItem[] {
+  if (cartCache === null) {
+    try {
+      cartCache = JSON.parse(localStorage.getItem('farmaciaCart') || '[]');
+    } catch (e) {
+      console.error('Error parsing cart from localStorage', e);
+      cartCache = [];
+    }
+  }
+  return cartCache!;
+}
+
+function setCart(update: (prev: CartItem[]) => CartItem[]) {
+  cartCache = update(readCart());
+  localStorage.setItem('farmaciaCart', JSON.stringify(cartCache));
+  listeners.forEach(listener => listener());
+}
+
+function subscribe(listener: () => void) {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}
+
 export function CartProvider({ children }: { children: React.ReactNode }) {
-  const [cart, setCart] = useState<CartItem[]>([]);
+  // Server and hydration render an empty cart, then the stored one.
+  const cart = useSyncExternalStore(subscribe, readCart, () => EMPTY_CART);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
-
-  // Load cart from localStorage on mount
-  useEffect(() => {
-    setIsMounted(true);
-    const savedCart = localStorage.getItem('farmaciaCart');
-    if (savedCart) {
-      try {
-        setCart(JSON.parse(savedCart));
-      } catch (e) {
-        console.error('Error parsing cart from localStorage', e);
-      }
-    }
-  }, []);
-
-  // Save cart to localStorage on change
-  useEffect(() => {
-    if (isMounted) {
-      localStorage.setItem('farmaciaCart', JSON.stringify(cart));
-    }
-  }, [cart, isMounted]);
 
   const addToCart = (product: Product) => {
     setCart(prev => {
@@ -84,7 +94,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     ));
   };
 
-  const clearCart = () => setCart([]);
+  const clearCart = () => setCart(() => []);
 
   const cartTotal = cart.reduce((total, item) => total + (item.precio * item.quantity), 0);
   const cartCount = cart.reduce((count, item) => count + item.quantity, 0);
