@@ -1,6 +1,8 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
+import LoginPanel from '@/components/panel/LoginPanel';
+import QrPedido from '@/components/panel/QrPedido';
 import type { Pedido } from '@/lib/orders';
 import type { CitaResumen } from '@/lib/gcalendar';
 
@@ -45,9 +47,8 @@ export default function PanelPedidos() {
   const [pedidos, setPedidos] = useState<PedidoPanel[] | null>(null);
   const [pestana, setPestana] = useState<'pedidos' | 'citas'>('pedidos');
   const [citas, setCitas] = useState<CitaResumen[] | null>(null);
-  const [password, setPassword] = useState('');
   const [error, setError] = useState('');
-  const [entrando, setEntrando] = useState(false);
+  const [qrDe, setQrDe] = useState<PedidoPanel | null>(null);
 
   const cargar = useCallback(async () => {
     const res = await fetch('/api/pedidos');
@@ -81,6 +82,7 @@ export default function PanelPedidos() {
   }, []);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- solo cambia el estado tras responder la API
     cargar();
     if (pestana === 'citas') cargarCitas();
     const id = setInterval(() => {
@@ -89,25 +91,6 @@ export default function PanelPedidos() {
     }, 30000);
     return () => clearInterval(id);
   }, [cargar, cargarCitas, pestana]);
-
-  async function entrar(e: React.FormEvent) {
-    e.preventDefault();
-    setEntrando(true);
-    setError('');
-    const res = await fetch('/api/pedidos/login', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password }),
-    });
-    setEntrando(false);
-    if (!res.ok) {
-      const data = await res.json().catch(() => null);
-      setError(data?.error ?? 'No se pudo iniciar sesión.');
-      return;
-    }
-    setPassword('');
-    await cargar();
-  }
 
   async function mover(id: string, estado: Pedido['estado']) {
     const res = await fetch('/api/pedidos', {
@@ -144,32 +127,7 @@ export default function PanelPedidos() {
       <div className="mx-auto max-w-md px-4 py-16 md:px-8 md:py-24">
         <p className="stamp text-carton">Farmacia Contreras Alarcón · Argüelles</p>
         <h1 className="mt-2 font-display text-5xl font-extrabold uppercase text-ink [font-stretch:72%]">Panel</h1>
-        <form onSubmit={entrar} className="mt-8 rounded-[28px] border-2 border-ink/15 bg-board-2 p-6">
-          <label htmlFor="password" className="block text-sm font-bold text-ink">
-            Contraseña del panel
-          </label>
-          <input
-            id="password"
-            type="password"
-            value={password}
-            onChange={e => setPassword(e.target.value)}
-            autoComplete="current-password"
-            className="mt-2 w-full rounded-2xl border-2 border-ink/15 bg-white px-4 py-3 text-ink focus:border-carton focus:outline-none"
-            required
-          />
-          {error && (
-            <p role="alert" className="mt-3 text-sm font-bold text-alert">
-              {error}
-            </p>
-          )}
-          <button
-            type="submit"
-            disabled={entrando}
-            className="btn-signal btn-sm mt-5 w-full disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {entrando ? 'Entrando…' : 'Entrar'}
-          </button>
-        </form>
+        <LoginPanel onEntrar={cargar} aviso={error} />
       </div>
     );
   }
@@ -278,6 +236,11 @@ export default function PanelPedidos() {
                     {p.nota && (
                       <p className="mt-2 rounded-xl bg-mint/50 p-2 text-xs text-ink-soft">Nota: {p.nota}</p>
                     )}
+                    {next && (
+                      <button type="button" onClick={() => setQrDe(p)} className="chip mt-3 w-full text-sm">
+                        Ver QR de entrega
+                      </button>
+                    )}
                     <div className="mt-3 flex gap-2">
                       {prev && (
                         <button
@@ -305,6 +268,18 @@ export default function PanelPedidos() {
           );
         })}
       </div>
+      )}
+
+      {qrDe && (
+        <QrPedido
+          id={qrDe.id}
+          numero={qrDe.numero}
+          onCerrar={() => {
+            setQrDe(null);
+            // Al volver del escaneo, refleja la entrega sin esperar al refresco de 30 s.
+            cargar();
+          }}
+        />
       )}
     </div>
   );

@@ -36,6 +36,10 @@ export async function PATCH(request: Request) {
     if (error instanceof ErrorCredencial) {
       return NextResponse.json(SIN_CREDENCIAL, { status: 503 });
     }
+    // 5 = NOT_FOUND de gRPC: update() falla si el documento no existe.
+    if ((error as { code?: unknown }).code === 5) {
+      return NextResponse.json({ error: 'Pedido no encontrado.' }, { status: 404 });
+    }
     return NextResponse.json({ error: 'No se pudo actualizar el pedido.' }, { status: 500 });
   }
 }
