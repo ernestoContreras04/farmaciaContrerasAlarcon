@@ -8,7 +8,9 @@ const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Farmacia%20Con
 export default function Hero() {
   return (
     <section aria-labelledby="hero-title" className="bg-white">
-      <div className="mx-auto grid max-w-[90rem] items-center gap-8 px-4 pb-8 pt-8 md:gap-10 md:px-8 md:pb-12 md:pt-12 lg:grid-cols-12 lg:pt-9 lg:gap-12">
+      {/* En lg la portada llena la ventana bajo el navbar (4.5rem + 1px de borde): el
+          blanco sobrante se reparte por igual encima de la foto, entre foto y franja, y debajo */}
+      <div className="mx-auto grid max-w-[90rem] items-center gap-8 px-4 pb-8 pt-8 md:gap-10 md:px-8 md:pb-12 md:pt-12 lg:min-h-[calc(100svh-4.5rem-1px)] lg:grid-cols-12 lg:content-evenly lg:gap-x-12 lg:gap-y-10 lg:pb-10 lg:pt-6">
         {/* Text and calls to action */}
         <div className="lg:order-1 lg:col-span-5">
           {/* Logo completo como firma visual: versión oscura para el fondo blanco del hero */}
