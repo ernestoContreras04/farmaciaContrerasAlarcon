@@ -16,7 +16,7 @@ const SHARDS = [
   [14, 66, -200],
 ];
 
-export default function ProductPocket({ product, quantity }: { product: Product; quantity: number }) {
+export default function ProductPocket({ product, quantity, open, onToggle }: { product: Product; quantity: number; open: boolean; onToggle: () => void }) {
   const { addToCart } = useCart();
   const domeRef = useRef<HTMLDivElement>(null);
   const [popped, setPopped] = useState(false);
@@ -106,30 +106,45 @@ export default function ProductPocket({ product, quantity }: { product: Product;
   };
 
   return (
-    <li className="pocket-cell relative grid grid-cols-[7.5rem_1fr] gap-4 p-4 sm:flex sm:flex-col sm:gap-0 sm:p-5">
+    <li
+      className={
+        open
+          // Open: photo beside the text, so the card keeps the height of a closed one and the grid never stretches out of square.
+          ? 'pocket-cell relative col-span-2 grid gap-6 p-4 sm:grid-cols-[minmax(0,24rem)_1fr] sm:gap-8 sm:p-6'
+          : 'pocket-cell relative grid grid-cols-[7.5rem_1fr] gap-4 p-4 sm:flex sm:flex-col sm:gap-0 sm:p-5'
+      }
+    >
       <div ref={domeRef} className="relative">
-        <div
-          className={`pocket relative aspect-square overflow-hidden rounded-[30px] transition-[background,box-shadow] duration-300 ${
-            popped ? 'pocket-empty' : ''
-          }`}
+        <button
+          type="button"
+          onClick={onToggle}
+          aria-expanded={open}
+          aria-label={open ? `Reducir ${product.nombre}` : `Ampliar ${product.nombre} y ver su descripción`}
+          className="block w-full cursor-pointer rounded-[30px]"
         >
-          {product.imagen ? (
-            <Image
-              src={imageSrc}
-              alt=""
-              fill
-              sizes="(min-width: 1280px) 22vw, (min-width: 640px) 30vw, 120px"
-              unoptimized
-              className={`object-contain p-3 mix-blend-multiply transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:p-5 ${
-                popped ? 'scale-50 opacity-0' : 'scale-100 opacity-100'
-              }`}
-            />
-          ) : (
-            <span className="flex h-full w-full items-center justify-center text-carton">
-              <Picto name="capsula" className="h-12 w-12" />
-            </span>
-          )}
-        </div>
+          <div
+            className={`pocket relative aspect-square overflow-hidden rounded-[30px] transition-[background,box-shadow] duration-300 ${
+              popped ? 'pocket-empty' : ''
+            }`}
+          >
+            {product.imagen ? (
+              <Image
+                src={imageSrc}
+                alt=""
+                fill
+                sizes="(min-width: 1280px) 22vw, (min-width: 640px) 30vw, 120px"
+                unoptimized
+                className={`object-contain p-3 mix-blend-multiply transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] sm:p-5 ${
+                  popped ? 'scale-50 opacity-0' : 'scale-100 opacity-100'
+                }`}
+              />
+            ) : (
+              <span className="flex h-full w-full items-center justify-center text-carton">
+                <Picto name="capsula" className="h-12 w-12" />
+              </span>
+            )}
+          </div>
+        </button>
         {SHARDS.map((_, i) => (
           <span
             key={i}
@@ -147,12 +162,14 @@ export default function ProductPocket({ product, quantity }: { product: Product;
         )}
       </div>
 
-      <div className="flex min-w-0 flex-grow flex-col sm:mt-4">
+      <div className={`flex min-w-0 flex-grow flex-col ${open ? '' : 'sm:mt-4'}`}>
         <h3 className="font-sans text-[1.0625rem] font-bold normal-case leading-snug tracking-normal text-ink [font-stretch:100%]">
           {product.nombre}
         </h3>
         {product.marca && <p className="text-base text-ink-soft">{product.marca}</p>}
-        <p className="mt-1 line-clamp-2 text-base leading-snug text-ink-soft">{product.descripcion}</p>
+        {open && (
+          <p className="mt-1 text-base leading-snug text-ink-soft">{product.descripcion}</p>
+        )}
 
         <div className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 pt-4">
           <span className="font-display text-[2rem] font-extrabold leading-none tabular-nums text-ink [font-stretch:72%]">

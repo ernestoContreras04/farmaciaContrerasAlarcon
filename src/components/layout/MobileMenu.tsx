@@ -33,7 +33,7 @@ export default function MobileMenu() {
         <nav
           id="mobile-menu"
           aria-label="Principal"
-          className="menu-panel carton-deep absolute inset-x-0 top-full border-b border-white/10"
+          className="menu-panel carton-deep absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-b md:max-h-[calc(100dvh-4.5rem)] border-white/10"
         >
           <ul className="mx-auto max-w-[90rem] px-4 py-3 md:px-8">
             {NAV_LINKS.map(link => (
@@ -48,10 +48,15 @@ export default function MobileMenu() {
                 </Link>
               </li>
             ))}
-            <li className="pt-4 pb-2">
-              <Link href="/catalogo" onClick={() => setOpen(false)} className="btn-signal w-full">
-                Ver el catálogo
-              </Link>
+            <li>
+              <a
+                href="tel:+34915597857"
+                onClick={() => setOpen(false)}
+                className="flex min-h-14 items-center justify-between font-display text-2xl font-extrabold uppercase [font-stretch:72%]"
+              >
+                915 59 78 57
+                <Picto name="telefono" className="h-6 w-6 text-mint" />
+              </a>
             </li>
           </ul>
         </nav>

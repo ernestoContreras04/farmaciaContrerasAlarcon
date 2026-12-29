@@ -97,6 +97,7 @@ const PATHS: Record<string, ReactElement> = {
     </>
   ),
   flecha: <path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5" />,
+  'flecha-abajo': <path d="M12 4v15M6.5 13.5L12 19l5.5-5.5" />,
   cerrar: <path d="M6 6l12 12M18 6L6 18" />,
   menu: <path d="M4 7h16M4 12h16M4 17h10" />,
   mas: <path d="M12 5v14M5 12h14" />,

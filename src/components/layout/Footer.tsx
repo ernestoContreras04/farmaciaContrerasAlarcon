@@ -16,15 +16,13 @@ export default function Footer() {
       <div aria-hidden="true" className="perf-x text-mint/40" />
       <div className="mx-auto grid max-w-[90rem] gap-12 px-4 py-16 md:px-8 md:py-20 lg:grid-cols-12">
         <div className="lg:col-span-5">
-          <span className="inline-block rounded-xl bg-white p-2.5">
-            <Image
-              src="/logo-farmacia-recorte.webp"
-              alt="Farmacia Contreras Alarcón"
-              width={224}
-              height={198}
-              className="h-24 w-auto"
-            />
-          </span>
+          <Image
+            src="/logo-farmacia-clara.webp"
+            alt="Farmacia Contreras Alarcón"
+            width={1257}
+            height={1298}
+            className="h-24 w-auto"
+          />
           <p className="mt-6 max-w-[38ch] text-mint">
             Tu farmacia de confianza en Argüelles. Atención cercana, personalizada y experta para toda la familia.
           </p>

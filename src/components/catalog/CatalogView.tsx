@@ -53,6 +53,9 @@ export default function CatalogView() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
+  // Only one product card expanded at a time, across the whole list.
+  const [openName, setOpenName] = useState<string | null>(null);
+  const toggleOpen = (name: string) => setOpenName(cur => (cur === name ? null : name));
 
   // Category, brand, sort and "see all" live in the URL, so a category can be linked and "back" works.
   const params = useSearchParams();
@@ -325,6 +328,8 @@ export default function CatalogView() {
                         key={`${product.nombre}-${index}`}
                         product={product}
                         quantity={quantities.get(product.nombre) ?? 0}
+                        open={openName === product.nombre}
+                        onToggle={() => toggleOpen(product.nombre)}
                       />
                     ))}
                   </ul>
@@ -342,7 +347,7 @@ export default function CatalogView() {
         <div className="mx-auto grid max-w-[90rem] gap-4 px-4 pb-6 pt-8 md:px-8 md:pb-8 md:pt-10 lg:grid-cols-12 lg:items-end lg:gap-8">
           <div className="lg:col-span-5">
             <h1 className="text-[clamp(2.5rem,5.5vw,4rem)] text-white">Catálogo</h1>
-            <p className="mt-2 max-w-[44ch] text-mint">Pide por WhatsApp y recoge en la farmacia.</p>
+            <p className="mt-2 max-w-[44ch] text-mint">Confirma tu pedido online y recógelo en la farmacia.</p>
           </div>
           <div className="lg:col-span-7">
             <label htmlFor="buscar" className="block font-bold text-white">
@@ -389,7 +394,13 @@ export default function CatalogView() {
         </div>
 
           <div className="mx-auto max-w-[90rem] px-4 pb-16 md:px-8">
-            <HubExtras items={items} quantities={quantities} onFamily={fam => selectFamily(fam)} />
+            <HubExtras
+              items={items}
+              quantities={quantities}
+              onFamily={fam => selectFamily(fam)}
+              openName={openName}
+              onToggle={toggleOpen}
+            />
           </div>
         </>
       ) : (

@@ -1,21 +1,21 @@
 import Hero from '@/components/home/Hero';
+import Dermofarmacia from '@/components/home/Dermofarmacia';
 import HowItWorks from '@/components/home/HowItWorks';
-import About from '@/components/home/About';
 import Services from '@/components/home/Services';
-import Brands from '@/components/home/Brands';
-import Reviews from '@/components/home/Reviews';
+import About from '@/components/home/About';
 import Location from '@/components/home/Location';
+import CenterAnchors from '@/components/home/CenterAnchors';
 
 export default function Home() {
   return (
     <>
       <Hero />
+      <Dermofarmacia />
       <HowItWorks />
-      <About />
       <Services />
-      <Brands />
-      <Reviews />
+      <About />
       <Location />
+      <CenterAnchors />
     </>
   );
 }

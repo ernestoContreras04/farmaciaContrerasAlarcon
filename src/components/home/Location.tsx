@@ -36,7 +36,7 @@ const ROWS = [
   },
   {
     icon: 'whatsapp',
-    label: 'Pedidos por WhatsApp',
+    label: 'Dudas por WhatsApp',
     value: (
       <a href="https://wa.me/34636363611" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center">
         <span className="link-draw">+34 636 363 611</span>

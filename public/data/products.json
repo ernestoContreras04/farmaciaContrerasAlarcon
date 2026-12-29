@@ -1,0 +1,1458 @@
+{
+  "metadata": {
+    "fecha_generacion": "2026-12-28T15:09:36.173Z",
+    "total_productos": 181,
+    "fuente": "Firestore (colección productos)",
+    "version": "1.0"
+  },
+  "productos": [
+    {
+      "nombre": "Densitium - Contorno de ojos 15ml",
+      "descripcion": "Piel madura, arrugas y pérdida de firmeza.\nSu fórmula corrige las ojeras, bolsas y las arrugas del contorno de los ojos. Rellena las líneas de expresión, alisa y reafirma el contorno de los ojos.",
+      "precio": 36.9,
+      "categoria": "Contorno de ojos",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284577799_Densitium - Contorno de ojos .png"
+    },
+    {
+      "nombre": "Superlativa Daily - Electra",
+      "descripcion": "Antiestrés. \n\nSuperlativa Daily, antes llamado Electra, con ingredientes naturales como Aswagandha, Bacopa y Goji, entre otros, te ayuda a gestionar el estrés con confianza y control. Ha demostrado un 98% de eficacia a las 4 semanas, observada en un estudio clínico Gold Standard.\n\nBeneficios:\n- Ayuda en periodos de ansiedad\n- Mejora el estado de ánimo\n- Contribuye al descanso\n- Potencia la energía\n- Impulsa el rendimiento cognitivo",
+      "precio": 29.9,
+      "categoria": "Antiestrés",
+      "marca": "Superlativa",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376171010_Superlativa Daily .png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Medio Compact",
+      "descripcion": "Cepillo para higiene bucal diaria en adultos.\nIdeal para el cepillado fuera de casa.\nPacientes con encías sanas, sin alteraciones dentales y gingivales importantes.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107851066_vitis-medio-access-compact_pack-NEW.jpg"
+    },
+    {
+      "nombre": "Sensifine - Bálsamo desmaquillante",
+      "descripcion": "Pieles sensibles, reactivas e intolerantes.\nBálsamo desmaquillante: Con sólo 9 ingredientes, permite a las pieles más sensibles y reactivas reducir las irritaciones causadas por el día a día. Su textura de bálsamo en aceite y su aroma a coco envuelven la piel para eliminar en profundidad el maquillaje, incluso el resistente al agua.",
+      "precio": 17.9,
+      "categoria": "Bálsamo desmaquillante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373194126_Sensifine - Bálsamo desmaquillante.png"
+    },
+    {
+      "nombre": "[B3] Ampollas Hidratación",
+      "descripcion": "Sérum hidratación, para piel tersa y relajada.",
+      "precio": 41.9,
+      "categoria": "Sérum, ampollas",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756201507175_b3 ampoule hydra.png"
+    },
+    {
+      "nombre": "NHCO - AminoUritis",
+      "descripcion": "Defensas sistema urinario. Solución concentrada de micronutrición gracias a extractos de diente de león y grosella negra, extracto de equinácea que contribuye al mantenimiento de la salud urinaria y vitamina C que ayuda al funcionamiento normal del sistema inmunitario.",
+      "precio": 14.9,
+      "categoria": "Bienestar Femenino.",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756287867240_Captura de pantalla 2025-08-27 114148.png"
+    },
+    {
+      "nombre": "Spirial - Desodorante Roll-on vegetal",
+      "descripcion": "Desodorante roll-on que regula la transpiración leve a moderada de las axilas, eficaz durante 24h. Alta tolerancia formulado con un 98% de ingredientes de origen natural para todo tipo de pieles.",
+      "precio": 11.3,
+      "categoria": "Desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756282119651_Spirial - Desodorante roll-on vegetal 50ml.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Mini",
+      "descripcion": "Interprox® Mini ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales medianos. (Tamaño: PHD = 1.4)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111195575_03_mini.webp"
+    },
+    {
+      "nombre": "Topialyse - Aceite Limpiador",
+      "descripcion": "Piel muy seca atópica",
+      "precio": 22.9,
+      "categoria": "Aceite Limpiador",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/Topialyse - Aceite limpiador - Piel muy seca a atópica 22.90e.png"
+    },
+    {
+      "nombre": "NHCO - Calcium",
+      "descripcion": "Amino-quelado. \nEl calcio junto a las vitaminas D y K contribuyen al mantenimiento de los huesos en condiciones normales.\nLa vitamina D contribuye a la absorción y utilización normal de calcio y fósforo y contribuye al mantenimiento de niveles normales de calcio en sangre.\nEl calcio y la vitamina D contribuyen al funcionamiento normal de los músculos.",
+      "precio": 23.9,
+      "categoria": "Minerales - Articulaciones - Bienestar femenino",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374007781_Captura de pantalla 2025-08-28 113501.png"
+    },
+    {
+      "nombre": "Sensifine - Bálsamo desmaquillante",
+      "descripcion": "Pieles sensibles, reactivas e intolerantes",
+      "precio": 17.9,
+      "categoria": "Bálsamo desmaquillante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756158526724_Sensifine - Bálsamo desmaquillante - Pieles sensibles, reactivas e intolerantes 17,90e.png"
+    },
+    {
+      "nombre": "VinoHydra - Gelatina Limpiadora Hidratante 150ml",
+      "descripcion": "Hidratación y Pieles sensibles. \nFormulada especialmente para las pieles secas y sensibles, elimina el maquillaje y limpia la piel en un solo gesto, preservando a la vez la barrera cutánea. Su fórmula suave sin sulfatos y sin jabón previene la deshidratación: desde la primera aplicación, la piel está suave, confortable e hidratada.",
+      "precio": 16.9,
+      "categoria": "Gelatina Limpiadora",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756481004957_VinoHydra - gele.png"
+    },
+    {
+      "nombre": "Sensifine - Crema hidratación 40ml",
+      "descripcion": "Pieles sensibles, reactivas e intolerantes.\nTratamiento hidratante y calmante que alivia las pieles hipersensibles. Textura gel-crema cremosa enriquecida con aceite de aguacate para aportar confort e hidratación durante 24h sin acabado graso.",
+      "precio": 21.5,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374484016_Sensifine - Crema hidratante 40ml.png"
+    },
+    {
+      "nombre": "Sun Secure - Aceite SPF50",
+      "descripcion": "Alta protección solar en formato aceite seco: nutritivo y de acabado satinado. Adecuado para el rostro, el cuerpo y el cabello.",
+      "precio": 27.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229615150_sun secure aceite .png"
+    },
+    {
+      "nombre": "Densitium - Crema antiedad 50ml",
+      "descripcion": "Crema antienvejecimiento y nutritiva para pieles normales a secas. Redensifica y reafirma la piel además de unificar la tez.",
+      "precio": 49.9,
+      "categoria": "Crema antiedad",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284326103_Densitium - Crema.png"
+    },
+    {
+      "nombre": "NHCO - Zinc",
+      "descripcion": "Amino-quelado. El zinc es un oligoelemento esencial para el cuerpo. En particular, contribuye al mantenimiento de la piel en condiciones normales, al funcionamiento normal del sistema inmunitario y además contribuye a la fertilidad y reproducción normales.",
+      "precio": 16.9,
+      "categoria": "Minerales - Inmunidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373082413_Captura de pantalla 2025-08-28 112158.png"
+    },
+    {
+      "nombre": "Biotic - [C20]Biotic 50ml",
+      "descripcion": "Compuesto a base de ingredientes activos regeneradores se enriquece con un 20 % de vitamina C optimizada para revitalizar, revelar la luminosidad de la piel y uniformizar la tez. Su textura cremosa y energizante está compuesta por microesferas enriquecidas con vitaminas que liberan su actividad antioxidante cuando se aplican sobre la piel, proporcionando luminosidad las 24 horas del día.",
+      "precio": 47.9,
+      "categoria": "Crema día",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756372608733_biotic - c2o.png"
+    },
+    {
+      "nombre": "GSE Influbiotic Rapid Junior",
+      "descripcion": "Complemento alimenticio que favorece el equilibrio fisiológico en caso de molestias relacionadas con las afecciones estacionales y el bienestar.",
+      "precio": 17.8,
+      "categoria": "Jarabe",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756382431113_Captura de pantalla 2025-08-28 135857.png"
+    },
+    {
+      "nombre": "Superlativa - Clean Detox",
+      "descripcion": "Reduce la retención de líquidos.\nClean Detox favorece la detoxificación natural del organismo gracias a una mezcla eficaz de ingredientes, presentados en un práctico formato gotero.\n\nBeneficios:\n- Detoxifica el organismo\n- Diurético suave\n- Antioxidante e inmunoestimulante\n- Tónico digestivo",
+      "precio": 22.9,
+      "categoria": "Detox",
+      "marca": "Superlativa",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376986115_superlativa - clean detox.png"
+    },
+    {
+      "nombre": "GSE Efferbiotic Rapid",
+      "descripcion": "Complemento alimenticio a base de extractos vegetales: favorece el equilibrio fisiológico en caso de molestias relacionadas con afecciones estacionales.",
+      "precio": 17.5,
+      "categoria": "Comprimidos efervescentes",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756382696497_Captura de pantalla 2025-08-28 140327.png"
+    },
+    {
+      "nombre": "BE LEVELS - Collagen",
+      "descripcion": "Complejo de péptidos de colágeno hidrolizado de alta absorción (tipo I), con ácido hialurónico y vitamina C, que ayuda a mejorar la elasticidad de la piel, reducir arrugas y fortalecer articulaciones y ligamentos.",
+      "precio": 35.9,
+      "categoria": "Polvo",
+      "marca": "BE LEVELS",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1787760628109_belevels7197 copy.png"
+    },
+    {
+      "nombre": "Sun Secure - Eau Solaire SPF50+ 200 ml",
+      "descripcion": "Protección solar muy alta. Agua bifásica ultraligera e invisible.",
+      "precio": 27.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229174583_sun secure eau solaire.png"
+    },
+    {
+      "nombre": "Physiopure - Gel espuma",
+      "descripcion": "Productos limpiadores y desmaquillantes que oxigenan la piel",
+      "precio": 18.9,
+      "categoria": "Gel espuma",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756159024191_Physiopure - Gel espuma - Productos limpiadores y desmaquillantes que oxigenan la piel - 18,90e.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Kids",
+      "descripcion": "Higiene bucal diaria en niños mayores de 3 años",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109317721_vitis-Kid_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Densitium - Bálsamo de noche 50ml",
+      "descripcion": "Piel madura, arrugas y pérdida de firmeza.\nAntienvejecimiento completo y ultrarregenerador para todo tipo de pieles. Su fórmula principal ofrece una verdadera acción regeneradora mientras duermes para una piel más suave y fresca al despertar. La piel se reafirma, tonifica y redensifica con cada uso. Su textura nutritiva y envolvente, delicadamente perfumada, calma y reconforta la piel.",
+      "precio": 49.9,
+      "categoria": "Crema de noche",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284668599_densitium - baume nuit.png"
+    },
+    {
+      "nombre": "VinoHydra - Crema Sorbete Hidratante Ácido hialurónico + Camomila 60ml",
+      "descripcion": "Hidratación y pieles sensibles. Piel normal.\nSu textura fresca como un sorbete y ultraligera, se funde instantáneamente en la piel, por tanto es ideal para las pieles normales, incluidas sensibles.",
+      "precio": 19.9,
+      "categoria": "Crema hidratación",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756479360688_Vinohydra sorbete.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Protesis",
+      "descripcion": "Es un cepillo específico que permite la limpieza diaria de prótesis, aparatos de ortodoncia removibles y férulas de descarga, para mantenerlas en unas condiciones óptimas de higiene y frescura.",
+      "precio": 8.6,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109717297_cepillo_0008_protesix.jpg"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Angular Plus Micro",
+      "descripcion": "Interprox® Plus Micro ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales pequeños. (Tamaño: PHD = 1.1)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110304889_2G_micro-864x1536.webp"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Angular Plus Maxi Conical",
+      "descripcion": "Interprox® Plus Maxi Conical ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cónica se adapta a los espacios interdentales grandes. (Tamaño: PHD = 2.3)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110600354_2G_maxi-conical-864x1536.webp"
+    },
+    {
+      "nombre": "Spirial - Desodorante Spray Antitranspirante",
+      "descripcion": "El antitranspirante suave y eficaz de 48 horas, para todo tipo de pieles, incluso las sensibles. Regula la transpiración normal a excesiva, absorbe la humedad y combate los malos olores con el máximo grado de tolerancia.",
+      "precio": 12.9,
+      "categoria": "Desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756282520081_Spirial - Desodorante Spray Anti-Transpirante.png"
+    },
+    {
+      "nombre": "Premier Cru - La Crema Riche con Patente Longevidad + Bioceramidas 50ml",
+      "descripcion": "Antiedad Global. Piel seca.\nReactiva los mecanismos de juventud de la piel y aumenta el rendimiento celular para corregir todos los marcadores de la edad: arrugas, manchas, volumen. Su textura rica, enriquecida con bio-ceramidas relipidantes, ayuda a reparar la barrera cutánea.",
+      "precio": 89.9,
+      "categoria": "Crema antiedad",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756484437217_Premier Cru la crema rica.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Cirugía",
+      "descripcion": "Cepillo para la limpieza de zonas donde se requiere máxima suavidad y confort de los tejidos blandos:\n- Tras intervenciones quirúrgicas (extracciones dentales, cirugía periodontal, colocación de injertos e implantes dentales, etc.), sutura de tejidos.\n- Higiene bucal delicada, presencia de aftas, irritación de la boca.\n- Limpieza de rebordes alveolares en personas con ausencia de piezas dentarias.",
+      "precio": 6.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769108437144_vitis-cirugia_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Densitium - Bi-Sérum 2x15ml",
+      "descripcion": "Doble sérum redensificante y remodelador del rostro. Su doble concentración de ingredientes activos dermatológicos antienvejecimiento combate la flacidez de la piel, las arrugas y la sequedad avanzada.",
+      "precio": 53.5,
+      "categoria": "Sérum antiedad",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756283546808_Densitium - Bi-Serum .png"
+    },
+    {
+      "nombre": "VinoHydra - Gelcream Hidratante Ácido hialurónico + Aloe Vera 60ml",
+      "descripcion": "Hidratación y pieles sensibles. Piel mixta.\nFormulado sin siliconas, su textura de gelcream ultrafresca se funde en la piel sin dejar acabado graso, por tanto es ideal para las pieles mixtas, incluidas sensibles. Instantáneamente, la piel está más flexible, como si estuviera rellena de agua, y el cutis está más fresco.",
+      "precio": 19.9,
+      "categoria": "Crema hidratante",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756479176617_Vinohydra crema rosa.png"
+    },
+    {
+      "nombre": "[A] Ampoule Lift",
+      "descripcion": "Primeras arrugas, tez apagada. Sérum 0,3% de retinol puro combinado con 2% de NovoRetinTM para una acción reforzada: renueva, re-textura y alisa visiblemente la piel. Para todo tipo de pieles.",
+      "precio": 43.9,
+      "categoria": "Sérum, ampollas",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756201407606_A Ampoule lift .png"
+    },
+    {
+      "nombre": "Cepillo dental infantil Vitis Baby",
+      "descripcion": "Higiene bucal diaria de encías y primeros dientes del bebé.\nIndicado a partir de los 0 años.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109215480_vitis-Baby_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Super Micro",
+      "descripcion": "Interprox® Super Micro ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales más pequeños. (Tamaño: PHD = 0.9)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111060161_01_super_micro.webp"
+    },
+    {
+      "nombre": "NHCO - AminoSkinAntiaging",
+      "descripcion": "Belleza de la piel. \nLa fórmula de mañana contiene colágeno y vitaminas C y E, que ayudan a proteger las células frente al daño oxidativo. El daño oxidativo puede ser en parte responsable del envejecimiento celular.\nLa fórmula de noche contiene aminoácidos y cobre, que contribuye a la pigmentación normal de la piel.",
+      "precio": 53,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374902862_Captura de pantalla 2025-08-28 115243.png"
+    },
+    {
+      "nombre": "SUN SECURE EASY STICK SPF50+",
+      "descripcion": "Protección solar de amplio espectro en un formato para llevar a cualquier parte.",
+      "precio": 15.9,
+      "categoria": "Protección solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756202704573_sun secure stick.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Conical",
+      "descripcion": "Interprox® Conical ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cónica se adapta a los espacios interdentales medianos. (Tamaño: PHD = 1.7)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111274975_04_conical.webp"
+    },
+    {
+      "nombre": "VinoHydra - Mascarilla-Crema Hidratante con Centella Asiática 75ml",
+      "descripcion": "Hidratación y pieles sensibles.\nNutre intensamente y calma las pieles secas, incluso las más sensibles.",
+      "precio": 23.9,
+      "categoria": "Mascarilla facial",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756481979316_VinoHydra - mascarilla.png"
+    },
+    {
+      "nombre": "BE LEVELS - Omega 3 (90 cápsulas)",
+      "descripcion": "Complemento básico y crucial para el bienestar general, que mejora la salud cardiovascular, cerebral, inmunologica y cognitiva, además de reducir la inflamación en el cuerpo.",
+      "precio": 38.9,
+      "categoria": "Capsulas",
+      "marca": "BE LEVELS",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1787760856463_60577ef5-77e4-4f6d-b37d-c2782a75b9c8.png"
+    },
+    {
+      "nombre": "Densitium - Crema rica 50ml",
+      "descripcion": "Piel madura, arrugas y pérdida de firmeza.\nTratamiento antienvejecimiento integral ultranutritivo para pieles secas a muy secas. Su fórmula principal rendensificante reafirma la piel y unifica la tez. Su textura enriquecida y cremosa, delicadamente perfumada, nutre y proporciona un intenso bienestar a la piel.",
+      "precio": 49.9,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284971206_Densitium - Crema rica.png"
+    },
+    {
+      "nombre": "Probiotic+AcidoPhiplus",
+      "descripcion": "Lactobacillus acidophilus es el principal colonizador del intestino delgado, de esta manera PROBIOTIC+ ACIDOPHIPLUS es un complemento alimenticio a base de Lactobacillus acidophilus, cepa bacteriana probiótica.\n\nPROBIOTIC+ ACIDOPHIPLUS garantiza, durante todo el período de vida útil del producto, la aportación de 10 mil millones de células por cápsula, gracias al uso del envase ACTIV-VIAL® que, a través del innovador sistema de barrera con elevada acción desecante, permite una óptima conservación en el tiempo.",
+      "precio": 19.9,
+      "categoria": "Probiótico",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756459572215_Captura de pantalla 2025-08-29 110553.png"
+    },
+    {
+      "nombre": "Densitium - Rose Eclat 50ml",
+      "descripcion": "Piel madura, arrugas y pérdida de firmeza.\nTratamiento antienvejecimiento matutino que proporciona un resplandor saludable inmediato. Con pigmentos rosados ilumina y unifica la tez, al tiempo que tensa y reafirma la piel.",
+      "precio": 49.9,
+      "categoria": "Crema de día",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284863190_Densitium - Rose eclat .png"
+    },
+    {
+      "nombre": "Vinopure - Tónico Purificante con Acido Salicílico - 200mL",
+      "descripcion": "Minimiza los poros, reduce las imperfecciones y matifica los brillos. La piel queda purificada, matificada, limpia y nítida.",
+      "precio": 16.9,
+      "categoria": "Limpieza facial",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756381330377_Vinopure - tonico.png"
+    },
+    {
+      "nombre": "NHCO - AminoAntiOx",
+      "descripcion": "Antioxidante premium. Protección celular. Fórmula completa de 25 ingredientes que incluye una mezcla innovadora de nucleótidos, un aminoácido precursor del glutatión, extracto de arándano y vitaminas C y E. Las vitaminas C y E contribuyen a la protección de las células frente al daño oxidativo.",
+      "precio": 24.99,
+      "categoria": "Protección celular.",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373202632_Captura de pantalla 2025-08-28 112509.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Angular Plus Mini",
+      "descripcion": "Interprox® Plus Mini ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales medianos.(Tamaño: PHD = 1.4)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110424591_2G_mini-1152x2048.webp"
+    },
+    {
+      "nombre": "Sun Secure - Extreme SPF50+",
+      "descripcion": "Protección solar para condiciones extremas. Gel ultramate multirresistente de tacto no graso y con protección dermatológica muy alta.",
+      "precio": 24.5,
+      "categoria": "Protección solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756203142973_Sun secure - extreme SPF50+.png"
+    },
+    {
+      "nombre": "BE LEVELS - Triple magnesium",
+      "descripcion": "Tres formas orgánicas y altamente absorbibles de magnesio que ayuda a disminuir la fatiga y el cansancio, mejorar la recuperación y el descanso, y el sistema nervioso, cardiaco y el funcionamiento cerebral.",
+      "precio": 29.9,
+      "categoria": "Cápsulas",
+      "marca": "BE LEVELS",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1787760363034_PORTADA-triple-magnesium-60.png"
+    },
+    {
+      "nombre": "Sun Secure - Leche SPF50+ 250ml",
+      "descripcion": "Muy alta protección solar en formato leche: fluida y aterciopelada. Apto para rostro y cuerpo.",
+      "precio": 27.9,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229380534_Sun secure - leche SPF50.png"
+    },
+    {
+      "nombre": "Sebiaclear - Gel espumoso",
+      "descripcion": "Piel propensa al acné",
+      "precio": 18.9,
+      "categoria": "Gel espumoso",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/Sebiaclear - Gel espumoso - Piel propensa al acné - 18,90e.png"
+    },
+    {
+      "nombre": "Premier Cru - El Contorno de Ojos con Patente Longevidad + Filler Redensificante Natural",
+      "descripcion": "Antiedad Global. Todo tipo de pieles.\nIlumina y despeja la mirada. Su fórmula corrige todo tipo de arrugas del contorno de los ojos y de los labios, y su aplicador descongestionante reduce las ojeras y las bolsas para rejuvenecer visiblemente la mirada.",
+      "precio": 49.9,
+      "categoria": "Contorno de ojos",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756484592632_Premier Cru - contorno.png"
+    },
+    {
+      "nombre": "Cicavit - DM+ Cicatrices 15g",
+      "descripcion": "Piel irritada y dañada.\nGel de silicona para tratar las cicatrices e imperfecciones, favorece la cicatrización y reduce las cicatrices tras tratamientos quirúrgicos o dermatológicos. Calma y alivia inmediatamente el prurito, reduciendo el enrojecimiento y la sensación tensa. Tiene una textura transparente, suave, no grasa y no pegajosa para crear una capa protectora y reparadora. Sólo para adultos.",
+      "precio": 22.9,
+      "categoria": "Gel cicatrizante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375372377_Cicavit - DM+ Cicatrices.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis medio access",
+      "descripcion": "Cepillo para higiene bucal diaria en adultos, con mayor precisión.\nAdolescentes y adultos con arcadas dentarias pequeñas y/o bocas con limitación de apertura bucal.\nNiños que pasan de un cepillo junior a adulto.\nPermite educar y supervisar la limpieza bucal en niños, ya que el mango se adapta a la mano de un adulto y el cabezal a boca del niño.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107587069_Vitis-medio-access_1-555x1536.jpg"
+    },
+    {
+      "nombre": "NHCO - AminoEnergy",
+      "descripcion": "Estimulante energizante. Contiene 10 ingredientes activos, incluyendo aminoácidos, ginseng que ayuda al organismo en caso de baja energía, vitaminas C y B6 y magnesio que ayudan a reducir la fatiga, así como guaraná que contribuye a la vitalidad.",
+      "precio": 21.89,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284824405_Captura de pantalla 2025-08-27 105139.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis suave",
+      "descripcion": "Cepillo para higiene bucal diaria en adultos.\nPacientes con encías sanas, sin alteraciones dentales y gingivales importantes",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107011135_vitis-Suave_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Cicavit - Crema HPPI 40ml",
+      "descripcion": "Piel irritada y dañada.\nCalma y favorece inmediatamente la reparación epidérmica acelerada y estética: mantiene el equilibrio de la microbiota cutánea y su nueva fórmula reforzada previene y corrige las marcas rojas y oscuras debidas al proceso de reparación. Su textura \"efecto vendaje\" protege y devuelve el confort a la piel sin que se sienta pegajosa. Desde las lesiones cotidianas hasta las necesidades específicas de hidratación.",
+      "precio": 11.9,
+      "categoria": "Crema cicatrizante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374928712_CICAVIT - creme hppi cicavit+ 40ml.png"
+    },
+    {
+      "nombre": "GSEvolved EYE OFTAL",
+      "descripcion": "Crema periocular y palpebral de uso tópico para el tratamiento de irritaciones, hinchazón, enrojecimiento y estados pruriginosos",
+      "precio": 13.9,
+      "categoria": "crema",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756464042288_Captura de pantalla 2025-08-29 123945.png"
+    },
+    {
+      "nombre": "Sebiaclear - Ampolla flash 30 ml",
+      "descripcion": "Serum contra las imperfecciones y el enrojecimiento formulado para pieles sensibles con tendencia al acné. Enriquecida con un 15% de ácido azelaico calma instantáneamente la piel mientras reduce visiblemente las imperfecciones. Combate eficazmente los puntos negros, espinillas, poros dilatados, enrojecimiento y las marcas.",
+      "precio": 39.95,
+      "categoria": "Sérum",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756232325275_Sebiaclear - Ampolla .png"
+    },
+    {
+      "nombre": "NHCO -AminoBrain",
+      "descripcion": "Rendimiento mental y cognitivo. Innovación Aminoscience® combinando aminoácidos con extractos de plantas que ayudan al rendimiento mental y físico. Neurogen, un extracto patentado de Panax quinquefolius, y bacopa que puede ayudar a mejorar la concentración y la memoria.",
+      "precio": 23.88,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284453623_Captura de pantalla 2025-08-27 104224.png"
+    },
+    {
+      "nombre": "Topialyse - Crema Barrera",
+      "descripcion": "Piel muyt seca a atópica. Triple acción que repara, restaura y protege las zonas reactivas e irritadas. Sin perfumes.",
+      "precio": 11.5,
+      "categoria": "Crema",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756201052599_Topialyse - Crema barrera.png"
+    },
+    {
+      "nombre": "GSE Oral Tabs Rapid regaliz",
+      "descripcion": "Comprimidos para el tratamiento y la prevención de los estados inflamatorios de la mucosa orofaríngea",
+      "precio": 10.9,
+      "categoria": "Comprimidos masticables",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756463494648_Captura de pantalla 2025-08-29 123004.png"
+    },
+    {
+      "nombre": "GSE Tussive Flu",
+      "descripcion": "Tos productiva. GSE TUSSIVE FLU es un complemento alimenticio en forma de jarabe a base de Extracto de Semilla de Pomelo, Gordolobo, Elecampane, Maidenhair y Helichrysum. El Extracto de Semilla de Pomelo puede contribuir al equilibrio microbiano del organismo. El Elecampane y el Maidenhair facilitan la fluidez de las secreciones bronquiales. El Gordolobo tiene un efecto calmante y calmante que alivia la garganta y la faringe.Helichrysum es útil para el bienestar de la garganta.",
+      "precio": 14.9,
+      "categoria": "Jarabe",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756462583333_Captura de pantalla 2025-08-29 121456.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Angular Plus Super Micro",
+      "descripcion": "Interprox® Plus Super Micro ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales más pequeños. (Tamaño: PHD = 0.9)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110185790_2G_super_micro-864x1536.webp"
+    },
+    {
+      "nombre": "Sebiaclear - Active Gel 40ml",
+      "descripcion": "Piel propensa al acné. Corrector intensivo de granos y espinillas, con acción antimarcas para pieles sensibles con tendencia al acné e imperfecciones severas",
+      "precio": 20.9,
+      "categoria": "Sérum",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756232464107_Sebiaclear - Active Gel.png"
+    },
+    {
+      "nombre": "GSE Ear Drops Free",
+      "descripcion": "Solución otológica para la sintomatología dolorosa e inflamatoria de la otitis externa y para la eliminación mecánica del tapón de cerumen",
+      "precio": 17.5,
+      "categoria": "Gotas Óticas",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756463132058_Captura de pantalla 2025-08-29 122333.png"
+    },
+    {
+      "nombre": "[CBD] Ampoule Resist",
+      "descripcion": "Sérum bifasico, concentrado calmante, corrige las molestias y enrojecimientos de las pieles sensibles e irritadas. CBD ultrapuro contra el estrés cutáneo.",
+      "precio": 43.9,
+      "categoria": "Sérum, ampollas",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756201882654_CBD Ampoule Resist.png"
+    },
+    {
+      "nombre": "Spirial - Gel de ducha desodorante 400ml",
+      "descripcion": "Gel de ducha desodorante 2 en 1: frescor intenso, limpieza para todo el cuerpo y desodorante con eficacia 24h.",
+      "precio": 21.9,
+      "categoria": "Gel de ducha desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756281339674_Spirial - Gel de ducha desodorante 400ml.png"
+    },
+    {
+      "nombre": "Spirial - Desodorante Roll-On 50ml",
+      "descripcion": "El desodorante que regula la transpiración normal a excesiva de las axilas, eficaz durante 48 horas, absorbe la humedad y combate los malos olores. No deja marcas, perfectamente adaptado a las pieles sensibles. Textura fresca y fluida con un final seco.",
+      "precio": 11.5,
+      "categoria": "Desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756282397705_Spirial - Desodorante Roll-On.png"
+    },
+    {
+      "nombre": "Vinopure - Gelatina Limpiadora Purificante con Acido Salicílico - 150mL",
+      "descripcion": "Piel con tendencia acneica.\nLimpia, minimiza los poros y disminuye el exceso de sebo sin resecar la piel. La piel queda limpia, fresca y luminosa.",
+      "precio": 16.9,
+      "categoria": "Limpieza facial",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756381205593_vinopure gelatina.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis suave access",
+      "descripcion": "Cepillo para higiene bucal diaria en adultos, con mayor precisión.\nAdolescentes y adultos con arcadas dentarias pequeñas y/o bocas con limitación de apertura bucal.\nNiños que pasan de un cepillo Junior a adulto.\nPermite educar y supervisar la limpieza bucal en niños, ya que el mango se adapta a la mano de un adulto y el cabezal a boca del niño.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107425753_vitis-Suave-access_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Sun Secure - Spray Pocket SPF50+",
+      "descripcion": "Protección solar para llevar a todas partes.",
+      "precio": 12.5,
+      "categoria": "Protección solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756203381060_SUn secure pocket.png"
+    },
+    {
+      "nombre": "Vinopure - Stop Granos con Acido Salicílico",
+      "descripcion": "Piel con tendencia acneica.\nReduce visiblemente los granos localizados en 4h. Sanea, seca y atenúa la rojez gracias a su textura verde claro.",
+      "precio": 11.9,
+      "categoria": "Crema granos",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756381509843_vinopure stop granos.png"
+    },
+    {
+      "nombre": "NHCO - AminoBalance",
+      "descripcion": "Equilibrio nervioso. A base de acetil-L-carnitina y L-triptófano, valeriana que por su efecto relajante ayuda a recuperar el bienestar mental, bacopa que ayuda al organismo a afrontar el estrés y magnesio que contribuye al funcionamiento normal del sistema nervioso y a la función psicológica normal.",
+      "precio": 22,
+      "categoria": "Sueño y equilibrio emocional",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373611489_Captura de pantalla 2025-08-28 113156.png"
+    },
+    {
+      "nombre": "NHCO - Magnesium",
+      "descripcion": "Amino-quelado. Los minerales amino-quelados son moléculas que unen un mineral a aminoácidos mediante procesos patentados. Esta técnica innovadora favorece su asimilación en comparación con otras formas de minerales. \nEl magnesio es un mineral esencial para el cuerpo, tiene varias funciones entre las más importantes es que contribuye:\n\nA la reducción del cansancio y la fatiga.\nA la función normal del sistema nervioso.\nAl normal funcionamiento de los músculos.\nA la síntesis normal de las proteínas.\nAl mantenimiento normal de los huesos y dientes.\nAl equilibrio electrolítico.",
+      "precio": 21.9,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756285429314_Captura de pantalla 2025-08-27 110000.png"
+    },
+    {
+      "nombre": "Vinoperfect - Crema Noche con Ácido Glicólico Antimanchas 50ml",
+      "descripcion": "Resplandor, Antimanchas. Todo tipo de pieles.\nCorrige las manchas y actúa como un peeling suave durante la noche para lucir una piel fresca y luminosa al despertar. Noche tras noche, las manchas oscuras se reducen visiblemente, la textura de la piel se alisa y el cutis se unifica.",
+      "precio": 35.9,
+      "categoria": "Crema antimanchas",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756477567427_Vinoperfect - crema antimanchas noche.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis medio",
+      "descripcion": "Higiene bucal diaria en adultos.\nPacientes con encías sanas, sin alteraciones dentales y gingivales importantes.",
+      "precio": 4.95,
+      "categoria": "Cepillo dental",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107204777_vitis-Medio_2-555x1536.jpg"
+    },
+    {
+      "nombre": "Sun Secure - Spray SPF50+ 200ml",
+      "descripcion": "Alta protección solar. Fluido lechoso de textura ligera con acabado seco e invisible.",
+      "precio": 25.9,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756231997108_sun secure spray.png"
+    },
+    {
+      "nombre": "Biotic - [HYALU]Biotic 50ml",
+      "descripcion": "Formulado a base de ingredientes activos regeneradores junto al ácido hialurónico para rellenar y alisar las líneas de deshidratación y las arrugas.",
+      "precio": 47.9,
+      "categoria": "Crema hidratación",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756372500846_Biotic - hyalu.png"
+    },
+    {
+      "nombre": "Sun Secure - Blur SPF50+ - Crema solar",
+      "descripcion": "Protector solar facial. Protección contra los rayos UVB, UVA y UVA largos, también ofrece una protección reforzada contra los efectos nocivos y el estrés oxidativo inducidos por la luz infrarroja y visible (incluida la luz azul) para combatir el envejecimiento acelerado de la piel. El potente complejo antioxidante (extracto de berro, vitamina E) y la niacinamida ayudan a combatir el envejecimiento acelerado de la piel.",
+      "precio": 24.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756202177733_Sun secure - Blur SPF50+.png"
+    },
+    {
+      "nombre": "NHCO - AminoSkin LineFiller",
+      "descripcion": "Péptidos de colágeno hidrolizado. Contiene Hidro.peptides 2kD (péptidos de colágeno hidrolizado), un extracto de granada y Aloe vera que ayuda a hidratar la piel y aporta nutrientes a las células epiteliales ayudando a mantener una piel sana. También concentra un precursor del ácido hialurónico y la vitamina C que ayuda a la formación normal de colágeno para el funcionamiento normal de la piel.",
+      "precio": 29.9,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375394772_Captura de pantalla 2025-08-28 120137.png"
+    },
+    {
+      "nombre": "Resveratrol - Lift - Sérum Lifting Firmeza con Resveratrol, Alternativa al Retinol 30ml",
+      "descripcion": "Antiarrugas, firmeza. Todo tipo de pieles.\nCorrige las arrugas y alisa el óvalo facial. Su fórmula ultraconcentrada actúa instantáneamente tensando los rasgos y reafirmando visiblemente la piel.",
+      "precio": 52.9,
+      "categoria": "Sérum firmeza",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756482550683_Resveratrol serum.png"
+    },
+    {
+      "nombre": "Topialyse - Barra de labios",
+      "descripcion": "Piel muy seca a atópica. Diseñado para labios sensibles, dañados y secos. Repara, calma e hidrata los labios sin perfume.",
+      "precio": 6.5,
+      "categoria": "Barra de labios",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756200812783_Topialyse - labios.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Micro",
+      "descripcion": "Interprox® Micro ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales pequeños. (Tamaño: PHD = 1.1)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111112023_02_micro.webp"
+    },
+    {
+      "nombre": "GSE Biotic Forte",
+      "descripcion": "Complemento alimenticio a base de extractos vegetales que favorecen el equilibrio fisiológico en caso de molestias relacionadas con las afecciones.",
+      "precio": 15.8,
+      "categoria": "Comprimidos",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756382586481_Captura de pantalla 2025-08-28 140120.png"
+    },
+    {
+      "nombre": "Sun Secure - Bruma SPF50+ 200ml",
+      "descripcion": "Alta proteccción solar en formato bruma: ligera, fresca, ultrafina e invisble.",
+      "precio": 26.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229270318_sun secure bruma.png"
+    },
+    {
+      "nombre": "Sun Secure - Mousse Autobronceante",
+      "descripcion": "Mousse para un bronceado natural y gradual, visible desde la primera aplicación y de rápida absorción, que deja la piel suave, agradable e hidratada de forma duradera.",
+      "precio": 23.9,
+      "categoria": "Protección solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756205023186_svr mousse autobronceador.png"
+    },
+    {
+      "nombre": "VinoHydra - Sérum Ácido Hialurónico 30ml",
+      "descripcion": "Hidratación y pieles sensibles. Todo tipo de pieles.\nCapta el agua intensamente y la difunde de manera continua durante todo el día. Restablece el equilibrio hídrico de la epidermis para que la piel esté repleta de agua y calmada, flexible y suave.",
+      "precio": 29.9,
+      "categoria": "Sérum Hidratación",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756479084769_Vinohydra serum.png"
+    },
+    {
+      "nombre": "Superlativa - Digest On",
+      "descripcion": "Mejora la digestión.\nDigest On aborda de manera efectiva y natural los problemas de hinchazón y gases, usando una fórmula con evidencia.\n\nBeneficios:\n- Reduce la hinchazón\n- Favorece la digestión\n- Antiinflamatorio y antioxidante\n- Alivia el dolor abdominal",
+      "precio": 31.9,
+      "categoria": "Suplementos digestivos",
+      "marca": "Superlativa",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376911467_superlativa - digest on.png"
+    },
+    {
+      "nombre": "NHCO - AminoHair",
+      "descripcion": "Crecimiento y vitalidad del cabello. 20 ingredientes activos se concentran en una fórmula única, incluyendo L-arginina, un extracto de Eruca sativa que estimula el bulbo capilar favoreciendo el crecimiento del cabello, aminoácidos que constituyen las fibras de queratina y zinc que contribuye al mantenimiento del cabello normal.",
+      "precio": 42.9,
+      "categoria": "Belleza - Cabello",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376955163_Captura de pantalla 2025-08-28 122754.png"
+    },
+    {
+      "nombre": "Sebiaclear - Mat+Pores",
+      "descripcion": "Matificante hidratante seborregulador contra los poros dilatados para pieles mixtas a grasas, incluso sensibles.",
+      "precio": 18.9,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756281025338_Sebiaclear - Mat+Pores.png"
+    },
+    {
+      "nombre": "Sebiaclear - Hydra 40ml",
+      "descripcion": "Piel propensa al acné.\nCrema hidratante, reparadora, para pieles con tendencia al acné, deshidratadas o sometidas a tratamientos desecantes. Calma las irritaciones causadas por la sequedad cutánea, repara la piel y actúa sobre las imperfecciones y enrojecimientos.",
+      "precio": 19.9,
+      "categoria": "Crema hidratante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756280836373_sebiaclear - hydra.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Maxi Conical",
+      "descripcion": "Interprox® Maxi Conical ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cónica se adapta a los espacios interdentales grandes. (Tamaño: PHD = 2.3)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111386845_06_maxi_conical.webp"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Ultra Suave",
+      "descripcion": "Cepillo para personas en etapa post quirúrgica tardía, después del uso del cepillo VITIS cirugía, aproximadamente tras 2 semanas de la intervención.\nPersonas con dientes y encías extremadamente sensibles.\nPersonas con enfermedad periodontal severa.",
+      "precio": 6.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769108332835_vitis-ultrasuave_1-555x1536.jpg"
+    },
+    {
+      "nombre": "NHCO - AminoSkin UV",
+      "descripcion": "Protección celular. Compuesto por 27 activos incluyendo L-tirosina, 3 pigmentos (licopeno, luteína y betacaroteno), colágeno, extracto de semillas de uva y polifenoles de té verde.",
+      "precio": 27.9,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376698410_Captura de pantalla 2025-08-28 122006.png"
+    },
+    {
+      "nombre": "Cicavit - Crema HPPI 100ml",
+      "descripcion": "Piel irritada y dañada.\nCalma y favorece inmediatamente la reparación epidérmica acelerada y estética: mantiene el equilibrio de la microbiota cutánea y su nueva fórmula reforzada previene y corrige las marcas rojas y oscuras debidas al proceso de reparación. Su textura \"efecto vendaje\" protege y devuelve el confort a la piel sin que se sienta pegajosa. Desde las lesiones cotidianas hasta las necesidades específicas de hidratación.",
+      "precio": 19.9,
+      "categoria": "Crema cicatrizante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375006800_cicavit 100.png"
+    },
+    {
+      "nombre": "Biotic - Colágeno",
+      "descripcion": "Arrugas, tez apagada e imperfecciones.\nFormulada a base de ingredientes activos regeneradores, enriquecida con colágeno vegetal para restaurar la elasticidad natural de la piel. Su textura cremosa, elástica y con memoria de forma, se funde con la piel de forma placentera y agradable. Día tras día, los signos del envejecimiento se reducen y la piel está más lisa, firme y tersa. La tez es más luminosa.",
+      "precio": 47.9,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756285235504_Biotic - collagen.png"
+    },
+    {
+      "nombre": "VinoHydra - Crema Hidratación Intensa 50ml",
+      "descripcion": "Hidratación y pieles sensibles. Piel seca.\nHidrata intensamente, nutre la piel y atenúa las rojeces y la sensación de tirantez y de incomodidad. La piel está visiblemente más flexible y se mantiene confortable durante todo el día.",
+      "precio": 19.9,
+      "categoria": "Crema Hidratación",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756480553942_VinoHydra crema tarro.png"
+    },
+    {
+      "nombre": "NHCO - AminoSkin Nutrition",
+      "descripcion": "Sequedad de la piel. Contiene Liposerum MB2, con ceramidas vegetales naturales, aminoácidos como L-serina y glicina, aceite de cártamo que ayuda a combatir la sequedad de la piel, así como aceite de onagra.",
+      "precio": 27.9,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375506440_Captura de pantalla 2025-08-28 120344.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Orthodontic Access",
+      "descripcion": "Cepillo para niños y adultos portadores de aparatos de ortodoncia (bandas localizadas en las molares, arcos, brackets, resortes, ligaduras, etc.",
+      "precio": 5.9,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769108218601_vitis-orthodontic-access_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Probiotic+Symgine",
+      "descripcion": "PROBIOTIC+ SYMGINE es un complemento alimenticio a base de Bifidobacterium lactis, Lacticaseibacillus rhamnosus y Lactiplantibacillus plantarum, una mezcla de probióticos.\nContiene edulcorante (sorbitol).",
+      "precio": 18.5,
+      "categoria": "Probiótico",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756461302802_Captura de pantalla 2025-08-29 115025.png"
+    },
+    {
+      "nombre": "Sebiaclear - Crema SPF50+",
+      "descripcion": "Piel propensa al acné. Tratamiento 2 en 1 que cuida y protege del sol. Reduce las imperfecciones y los puntos negros y suaviza la piel a la vez que la hidrata.",
+      "precio": 18.5,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756233732369_Sebiaclear - Crema SPF50+.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Nano",
+      "descripcion": "Interprox® Nano ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales más pequeños. (Tamaño: PHD = 0.7)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769111009092_00_nano.webp"
+    },
+    {
+      "nombre": "NHCO - L-Lysine",
+      "descripcion": "Aminoácido esencial. La L-lisina, un aminoácido esencial, se asocia con zinc, el cual contribuye al mantenimiento de la piel en condiciones normales, así como a la vitamina C y a la vitamina B6, que contribuyen al funcionamiento normal del sistema inmunitario.",
+      "precio": 16.9,
+      "categoria": "Inmunidad - Aminoácidos",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756372883965_Captura de pantalla 2025-08-27 124407.png"
+    },
+    {
+      "nombre": "Vinoclean - Aceite Tratante Desmaquillante 75ml",
+      "descripcion": "Desmaquillante y limpieza. Todo tipo de pieles.\nEficaz con todo tipo de maquillajes, incluso waterproof, su fórmula clean y vegana desmaquilla el rostro, los ojos y los labios con suavidad.",
+      "precio": 10.9,
+      "categoria": "Caudalie",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756478814793_Vinoclean peque.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Junior",
+      "descripcion": "Higiene bucal diaria en niños mayores de 6 años.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109439682_vitis-Junior_1-555x1536.jpg"
+    },
+    {
+      "nombre": "BE LEVELS - D3+K2 VITAMINS (60 cápsulas)",
+      "descripcion": "La combinación ideal de vitamina D3 y K2, esencial para una correcta salud ósea, muscular e inmunitaria, ayudando a reducir el riesgo de enfermedades y fortaleciendo dientes y huesos. Para personas que buscan fortalecer el sistema inmune, aumentar los niveles de vitamina D, además de potenciar sistemas inmunológicos debilitados o con enfermedades autoinmunes",
+      "precio": 25.9,
+      "categoria": "Cápsulas",
+      "marca": "BE LEVELS",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1787763484388_Belevels9597 copy.png"
+    },
+    {
+      "nombre": "Probiotic+Regular",
+      "descripcion": "PROBIOTIC+ REGULAR es un complemento alimenticio a base de Bifidobacterium lactis (HN019™) y fibra de Acacia, consiguiendo una mezcla de probióticos con una fibra soluble.",
+      "precio": 16.8,
+      "categoria": "Probiótico",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756460714006_Captura de pantalla 2025-08-29 114050.png"
+    },
+    {
+      "nombre": "NHCO - AminoFlex",
+      "descripcion": "Confort articular. Contiene glucosamina y condroitina, harpagofito y manganeso que contribuye a la formación normal del tejido conectivo.",
+      "precio": 44.9,
+      "categoria": "Articulaciones",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756286794888_Captura de pantalla 2025-08-27 112121.png"
+    },
+    {
+      "nombre": "GSE Influbiotic Rapid",
+      "descripcion": "Complemento alimenticio que favorece el equilibrio fisiológico en caso de molestias relacionadas con las afecciones estacionales y el bienestar",
+      "precio": 16.8,
+      "categoria": "sobres granulados",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756382312662_Captura de pantalla 2025-08-28 135439.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis duro",
+      "descripcion": "Higiene bucal diaria en adultos.\nPacientes con encías sanas, sin alteraciones dentales y gingivales importantes.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107258294_vitis-Duro_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Cicavit+ - Crema SPF50+",
+      "descripcion": "Piel irritada y dañada.\nUn tratamiento intensamente calmante que repara 7 veces más rápido. Protege de los rayos, reduce el riesgo de marcas rojas y oscuras. Su textura invisible se integra en la piel para calmarla intensamente y acelerar su reparación. Resistente al agua.",
+      "precio": 18.5,
+      "categoria": "Crema cicatrizante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375103480_cicavit spf50.png"
+    },
+    {
+      "nombre": "NHCO - AminoDetox",
+      "descripcion": "Funciones depurativas.\nAMINODETOX es un complemento alimenticio de los Laboratorios NHCO Nutrition® que reúne:\n\nCardo mariano para desintoxicación, diente de león que contribuye a la función hepática y biliar y chlorella que ayuda a eliminar metales pesados del cuerpo.\nMeliloto que promueve la buena circulación y un extracto de rizoma de hierba de grama.\nColina que contribuye al mantenimiento de la función hepática normal.\nExtracto de té verde.\nEl efecto benecioso se obtiene al consumir 30 ml/día.",
+      "precio": 22.99,
+      "categoria": "Detoxificación",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756285769903_Captura de pantalla 2025-08-27 110455.png"
+    },
+    {
+      "nombre": "Vinoperfect - Crema Antimanchas Niacinamida 50ml",
+      "descripcion": "Resplandor, Antimanchas. Todo tipo de pieles.\nPensada para prevenir o atenuar las manchas pigmentarias, cualquiera que sea su causa: sol, edad, acné, embarazo, luz azul. Enriquecida con viniferina y niacinamida, esta crema antimanchas es adecuada para todo tipo de pieles, incluso sensibles.",
+      "precio": 35.9,
+      "categoria": "Crema antimanchas",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756477417291_Vinoperfect - crema antimanchas .png"
+    },
+    {
+      "nombre": "GSE Nasal Multi-Action",
+      "descripcion": "GSE NASAL MULTI-ACTION se recomienda como tratamiento coadyuvante prioritario en presencia de procesos inflamatorios como rinitis de distintos orígenes (virales, bacterianos o alérgicos), sinusitis y sequedad de las mucosas nasales.\n\nEl producto sanitario GSE NASAL MULTI-ACTION es un descongestionante nasal. Actúa localmente por ósmosis y ayuda a reducir la congestión e indirectamente, la inflamación. GSE NASAL MULTI-ACTION es una solución hipertónica (1,1%) de agua marina enriquecida con CM beta-glucano, Gluconato de Cobre, Aloe Vera Bio y Aceite Esencial de Naranja. GSE NASAL MULTI-ACTION ejerce su multiacción localmente higienizando las fosas nasales, liberando la nariz del exceso de moco y ayudando a reducir la congestión nasal.",
+      "precio": 12.5,
+      "categoria": "Spray nasal",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756462000658_Captura de pantalla 2025-08-29 115852.png"
+    },
+    {
+      "nombre": "Vinoperfect - Tratamiento de Ojos Iluminador Niacinamida + Cafeína 15ml",
+      "descripcion": "Antiojeras. Todo tipo de pieles.\nCorrige todo tipo de ojeras, ya sean vasculares (ojeras azuladas o violetas) o pigmentarias (oscuras o negras). En un solo gesto, hidrata e ilumina el contorno de ojos gracias a su aplicador de cerámica refrescante y deja una mirada visiblemente fresca y descansada.",
+      "precio": 33.5,
+      "categoria": "Antiojeras",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756477697258_Vinoperfect- contorno de ojos.png"
+    },
+    {
+      "nombre": "Caudalie - Fluido Matificante Hidratante 60ml",
+      "descripcion": "Piel con tendencia acneica.\nUn fluido refrescante con una acción hidratante de larga duración y una acción anti-brillos. Reduce las imperfecciones (granos y puntos negros), afina la textura de la piel. La piel está hidratada, mate y sana.",
+      "precio": 19.9,
+      "categoria": "Crema",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756381079296_Vinopure fluido matificante hidratante.png"
+    },
+    {
+      "nombre": "Sun Secure - Protector solar mineral con color",
+      "descripcion": "Protección solar para pieles normales a mixtas mineral.",
+      "precio": 24.9,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229038999_sun secure mineral.png"
+    },
+    {
+      "nombre": "NHCO - AminoVeins",
+      "descripcion": "Circulación venosa. Combina 18 ingredientes activos, 3 de ellos aminoácidos, vitamina C que contribuye a la normal formación de colágeno para asegurar el funcionamiento normal de los vasos sanguíneos, castaño de indias y grosella negra que contribuyen a la circulación venosa y ayudan a disminuir la sensación de piernas pesadas.",
+      "precio": 22.9,
+      "categoria": "Circulación",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756285964273_Captura de pantalla 2025-08-27 111026.png"
+    },
+    {
+      "nombre": "NHCO - AminoComplex",
+      "descripcion": "Aminoácidos. Vitaminas. Minerales. Contribuye al equilibrio nutricional con un aporte de:\n\n9 aminoácidos esenciales.\n11 vitaminas de origen natural.\n6 minerales amino-quelados biodisponibles.\n5 extractos vegetales.",
+      "precio": 21.9,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284643365_Captura de pantalla 2025-08-27 104809.png"
+    },
+    {
+      "nombre": "NHCO - AminoSkin Lift",
+      "descripcion": "Belleza corporal. Concentra aminoácidos esenciales y péptidos de colágeno. Contiene vitamina C que contribuye a la formación normal de colágeno y zinc que contribuye a mantener las cualidades normales de la piel.",
+      "precio": 35.9,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375261620_Captura de pantalla 2025-08-28 115923.png"
+    },
+    {
+      "nombre": "GSE ORAL LENI•SPRAY",
+      "descripcion": "Spray oral con extractos con acción emoliente y calmante que favorecen el bienestar de la garganta",
+      "precio": 12.5,
+      "categoria": "Spray oral",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756462177104_Captura de pantalla 2025-08-29 120731.png"
+    },
+    {
+      "nombre": "GSE Eye Drops Click (estéril)",
+      "descripcion": "Gotas oculares en pipetas recerrables que forman una capa protectora sobre el ojo, protegiendo de los agentes externos y dando un rápido alivio",
+      "precio": 14.9,
+      "categoria": "Gotas oculares",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756463948175_Captura de pantalla 2025-08-29 123903.png"
+    },
+    {
+      "nombre": "GSE Oral Tabs Rapid Cítrico",
+      "descripcion": "Complemento alimenticio con Altea que promueve la función de las mucosas del aparato respiratorio y el bienestar de la garganta",
+      "precio": 10.9,
+      "categoria": "comprimidos masticables",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756462282477_Captura de pantalla 2025-08-29 120956.png"
+    },
+    {
+      "nombre": "Sebiaclear - Crema limpiadora",
+      "descripcion": "Crema limpiadora facial y corporal para pieles propensas al acné.",
+      "precio": 22.9,
+      "categoria": "Crema limpiadora",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756280923202_Sebiaclear - Crema limpiadora.png"
+    },
+    {
+      "nombre": "Cicavit - Crema de manos 75g",
+      "descripcion": "Piel irritada y dañada.\nNutre, repara intensamente y crea una protección invisible durante 8 horas.",
+      "precio": 13.5,
+      "categoria": "Crema de manos",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375184777_cicavit crema de manos.png"
+    },
+    {
+      "nombre": "Probiotic+Symbiotic riFlora",
+      "descripcion": "PROBIOTIC+ SYMBIOTIC riFLORA es un complemento alimenticio a base de 3 cepas probióticas (L. rhamnosus GG, L. plantarum, B. coagulans), Zinc y Vitaminas B2, B6 y B12. La Vitamina B2 contribuye al mantenimiento de las membranas mucosas en condiciones normales. El Zinc contribuye al metabolismo normal de macronutrientes y, junto con las Vitaminas B6 y B12, ayudan al funcionamiento normal del sistema inmunitario. Las Vitaminas B2, B6 y B12, además, contribuyen al funcionamiento normal del sistema nervioso.",
+      "precio": 17.8,
+      "categoria": "Probiótico",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756460985703_Captura de pantalla 2025-08-29 114706.png"
+    },
+    {
+      "nombre": "Vinoclean - Espuma Limpiadora Fleur de Vigne con Camomila - 150ml",
+      "descripcion": "Desmaquillante y limpieza. Todo tipo de pieles.\nLoción cristalina que se transforma en una espuma generosa y ligera para ofrecer a la piel confort y suavidad.",
+      "precio": 16.9,
+      "categoria": "Espuma limpiadora",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756478917225_Vinoclean - Espuma.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis duro access",
+      "descripcion": "Cepillo para higiene bucal diaria en adultos, con mayor precisión.\nAdolescentes y adultos con arcadas dentarias pequeñas y/o bocas con limitación de apertura bucal.\nNiños que pasan de un cepillo junior a adulto.\nPermite educar y supervisar la limpieza bucal en niños, ya que el mango se adapta a la mano de un adulto y el cabezal a boca del niño",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769107652739_Vitis-duro-access_1-555x1536.jpg"
+    },
+    {
+      "nombre": "NHCO - AminoSkin Pure",
+      "descripcion": "Piel grasa o con imperfecciones. Fórmula que combina 16 ingredientes activos que incluyen lisina, A.I.F-Derma, bardana que ayuda con los problemas de la piel y pensamiento salvaje reconocido por ayudar las pieles problemáticas y grasas.",
+      "precio": 23,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376835844_Captura de pantalla 2025-08-28 122542.png"
+    },
+    {
+      "nombre": "Vinoclean - Aceite tratante desmaquillante 150ml",
+      "descripcion": "Desmaquillado y limpieza. Todo tipo de pieles.\nEficaz con todo tipo de maquillajes, incluso waterproof, su fórmula clean y vegana desmaquilla el rostro, los ojos y los labios con suavidad.",
+      "precio": 19.5,
+      "categoria": "Desmaquillante",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756478707553_Vinoclean - aceite desmaq.png"
+    },
+    {
+      "nombre": "NHCO - AminoDefense",
+      "descripcion": "Sistema inmunitario. El sistema inmunitario es un sistema biológico de defensa del organismo ante agentes patógenos. Este sistema crucial y complejo tiene como principal función proteger al organismo. Preservar y fortalecer las defensas inmunitarias naturales permite a nuestro organismo hacer frente a las agresiones externas. Esta fórmula contiene 31 nutrientes activos incluyendo L-glutamina combinada con equinácea, vitamina D, cúrcuma y ginseng. La vitamina D contribuye al funcionamiento normal del sistema inmunitario.",
+      "precio": 19.99,
+      "categoria": "Inmunidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756288579669_Captura de pantalla 2025-08-27 114846.png"
+    },
+    {
+      "nombre": "Biotic - [FILLER] Biotic 15ml",
+      "descripcion": "Contorno de ojos y labios. Su composición a base de ingredientes activos regeneradores está enriquecido con péptidos para levantar y rellenar las líneas de deshidratación y relajar los rasgos del rostro. Su textura fresca, no pegajosa y con una delicada fragancia hidrata y rellena en profundidad para dar más volumen a la piel. Día tras día, los rasgos se relajan, el contorno de los ojos se eleva y el de los labios se rellena.",
+      "precio": 34.9,
+      "categoria": "Contorno de ojos",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375488593_filler biotic.png"
+    },
+    {
+      "nombre": "GSE Oral Tabs Rapid Junior",
+      "descripcion": "Comprimidos para el tratamiento y la prevención de los estados inflamatorios de la mucosa orofaríngea",
+      "precio": 10.5,
+      "categoria": "Comprimidos masticables",
+      "marca": "Prodeco Pharma",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756463378731_Captura de pantalla 2025-08-29 122839.png"
+    },
+    {
+      "nombre": "Topialyse - Crema de manos",
+      "descripcion": "Piel muy seca a atópica. Crema de manos hidratante y reparadora. Formulada con una fase grasa y manteca de karité proporciona una nutrición intensa y una suavidad inmediata. Acabado no graso y no pegajoso.",
+      "precio": 7.9,
+      "categoria": "Crema de manos",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756200944079_Topialyse - crema de manos.png"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Perio",
+      "descripcion": "Cepillo para personas que padecen o han padecido enfermedad periodontal y con ausencia de puntos de contacto.\nHigiene bucal de espacios interproximales amplios.",
+      "precio": 6.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769108504635_vitis-perio_1-555x1536.jpg"
+    },
+    {
+      "nombre": "[C] Ampollas antioxidante",
+      "descripcion": "Sérum Vitamina C antioxidante, regenerador para una tez uniforme y radiante.",
+      "precio": 43.9,
+      "categoria": "Sérum, ampollas",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756201583783_c ampoule anti-ox.png"
+    },
+    {
+      "nombre": "Resveratrol-Lift Crema Cachemir Redensificante con Resveratrol, Alternativa al Retinol 50ml",
+      "descripcion": "Antiarrugas, firmeza. Todo tipo de pieles.\nCorrige las arrugas y reafirma la piel. En un solo gesto, la piel está nutrida, alisada y visiblemente redensificada.",
+      "precio": 47.9,
+      "categoria": "Crema reafirmante",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756483133356_Resveratrol lift crema .png"
+    },
+    {
+      "nombre": "Vinoperfect - Esencia con Ácido Glicólico Luminosidad 100ml",
+      "descripcion": "Resplandor. Todo tipo de pieles.\nPreviene y atenúa las manchas pigmentarias, cualquiera que sea su causa: sol, acné, edad, embarazo.\nelimina las células muertas responsables del cutis apagado y reaviva el resplandor natural de la piel. Su textura acuosa, entre sérum y loción, penetra instantáneamente y prepara la piel para el resto de rutina antimanchas.",
+      "precio": 21.9,
+      "categoria": "Esencia antimanchas",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756478613529_Vinoperfect - esencia concentrada.png"
+    },
+    {
+      "nombre": "NHCO - AminoPeriod",
+      "descripcion": "Ciclo menstrual. Fórmula innovadora con 14 ingredientes activos que incluye aminoácidos y PEA* asociados con sauzgatillo que ayuda a promover el bienestar antes y durante el ciclo menstrual, milenrama que contribuye a aliviar los calambres abdominales y vitamina B6 para ayudar a reducir la fatiga y contribuye al funcionamiento normal del sistema nervioso.",
+      "precio": 19.9,
+      "categoria": "Bienestar femenino",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756287244610_Captura de pantalla 2025-08-27 113158.png"
+    },
+    {
+      "nombre": "Sebiaclear - Sérum",
+      "descripcion": "Piel propensa al acné. Tratamiento para las imperfecciones y marcas. Corrige y protege la piel.",
+      "precio": 26.9,
+      "categoria": "Sérum",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756232144203_Sebiaclear - Serum.png"
+    },
+    {
+      "nombre": "Cepillo dental Interprox Angular Nano",
+      "descripcion": "Interprox® Plus Nano ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cilíndrica se adapta a los espacios interdentales más pequeños. (Tamaño: PHD = 0.7)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110072687_2G_nano-864x1536.webp"
+    },
+    {
+      "nombre": "Topialyse - Bálsamo protector",
+      "descripcion": "Piel muy seca a atópica. Tratamiento enriquecido con ceramidas AD patentadas que proporciona protección contra las agresiones externas. Calma de forma inmediata y duradera el picor.",
+      "precio": 25.9,
+      "categoria": "Bálsamo protector",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756199686762_Topialyse - Baume protect+ .png"
+    },
+    {
+      "nombre": "NHCO - AminoVital",
+      "descripcion": "Cansancio y fatiga. Agotamiento. Fórmula innovadora que contiene aminoácidos, un extracto científicamente estudiado Robuvit®, eleuterococo que ayuda a las capacidades mentales y físicas en casos de cansancio o agotamiento y un extracto de rodiola.",
+      "precio": 28.89,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756284946155_Captura de pantalla 2025-08-27 105417.png"
+    },
+    {
+      "nombre": "Biotic - [PEPTI]Biotic 50ml",
+      "descripcion": "Formulado a base de ingredientes activos regeneradores está enriquecida con péptidos que alisan las irregularidades y controlan los brillos. Su textura en gel matificante es ligera, no pegajosa y proporciona un acabado mate durante 24 horas.",
+      "precio": 47.9,
+      "categoria": "Crema día",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756372687253_biotic - peptibiotic.png"
+    },
+    {
+      "nombre": "Sun Secure - Blur teinté SPF50+",
+      "descripcion": "Protección solar con color - Rayos UVB, UVA y UVA largos, también ofrece una protección reforzada contra los efectos nocivos y el estrés oxidativo inducidos por la luz infrarroja y visible (incluida la luz azul) para combatir el envejecimiento acelerado de la piel. El potente complejo antioxidante (extracto de berro, vitamina E) y la niacinamida ayudan a combatir el envejecimiento acelerado de la piel.",
+      "precio": 24.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756202634125_Sun secure - Blur teinté SPF50+.png"
+    },
+    {
+      "nombre": "NHCO - AminoPause",
+      "descripcion": "Menopausia. Especialmente diseñado para periodos de perimenopausia y menopausia, AminoPause contiene 20 ingredientes activos.\n\nLa fórmula de mañana contiene beta-alanina, vitamina B6 que ayuda a regular la actividad hormonal, un extracto de espino que ayuda a reducir el nerviosismo y la irritabilidad y vitaminas del grupo B como la vitamina B5 que ayuda a reducir el cansancio y la fatiga.\nLa fórmula de noche asocia aceite de onagra, omega-3 y vitamina E.",
+      "precio": 37.89,
+      "categoria": "Bienestar femenino.",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756287080759_Captura de pantalla 2025-08-27 112919.png"
+    },
+    {
+      "nombre": "Sebiaclear - Cicapeel",
+      "descripcion": "Piel propensa al acné. Tratamiento contra los granos con efecto 24h en forma de gel para pieles mixtas a grasas con tendencia al acné, incluso en pieles sensibles.",
+      "precio": 14.9,
+      "categoria": "Exfoliante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756232623970_Sebiaclear - Cicapeel.png"
+    },
+    {
+      "nombre": "Seda dental Vitis sin cera",
+      "descripcion": "VITIS seda dental sin cera reduce eficazmente la placa bacteriana del espacio interproximal y bajo la línea de las encías previniendo la aparición de caries, gingivitis y enfermedad periodontal.\nAlcanza las zonas difíciles de acceder con el cepillo.\nFácil penetración en los espacios interproximales: Las microceras que contiene la cera facilitan su deslizamiento por los espacios más estrechos, previniendo dañar los tejidos blandos.\nIdeal para adquirir el hábito de uso de la seda",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109008131_sedas7-3_big.jpg"
+    },
+    {
+      "nombre": "Cepillo dental Vitis Orthodontic",
+      "descripcion": "Cepillo para adultos portadores de aparatos de ortodoncia (bandas metálicas localizadas en las molares, arcos, brackets, resortes, ligaduras, etc.).",
+      "precio": 5.9,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769108025602_vitis-orthodontic_1-555x1536.jpg"
+    },
+    {
+      "nombre": "Superlativa - Cycle Balance - Aphrodite",
+      "descripcion": "Regula el balance hormonal.\nCycle Balance ayuda a favorecer el equilibrio hormonal de manera efectiva y segura, gracias a su fórmula natural avanzada a base de plantas adaptógenas. Indicado para el sexo femenino.\n\nBeneficios: \n- Apoya el balance hormonal.\n- Regula el ciclo menstrual.\n- Alivia los síntomas de la menopausia \n- Aumenta la libido",
+      "precio": 29.9,
+      "categoria": "Balance hormonal",
+      "marca": "Superlativa",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376709499_Superlativa cycle balance - Aphrodite.png"
+    },
+    {
+      "nombre": "Cicavit  - bálsamo labial 70g",
+      "descripcion": "Cuidado diario de los labios secos a muy secos, agrietados, dañados, tensos e irritados. Deja una película protectora que protege contra todo tipo de agresiones externas, hidrata y ayuda a reparar la barrera cutánea.",
+      "precio": 9.9,
+      "categoria": "Labial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375285072_cicavit labios.png"
+    },
+    {
+      "nombre": "Topialyse - Bálsamo limpiador 400ml",
+      "descripcion": "Piel muy seca a atópica. Bálsamo limpiador sin perfume que calma, protege contra la sequedad y el picor grave.",
+      "precio": 18.9,
+      "categoria": "Bálsamo limpiador",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756200691577_Topialyse - Baume Lavant 400ml.png"
+    },
+    {
+      "nombre": "Sebiaclear - Active Teinté 40ml",
+      "descripcion": "Piel propensa al acné. Tratamiento unificador con color que corrige las imperfecciones y las marcas de las pieles mixtas a grasas con tendencia al acné, incluso en pieles sensibles",
+      "precio": 21.9,
+      "categoria": "Crema facial",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756233624041_Sebiaclear - Active Teinté.png"
+    },
+    {
+      "nombre": "Vinoperfect - Espuma Micropeeling Luminosidad con Ácido Mandélico (AHA) 100ml",
+      "descripcion": "Resplandor, Antimanchas. Todo tipo de pieles.\nLimpieza en profundidad para eliminar las células muertas con una exfoliación queratolítica suave. Para una tez más radiante y unificada.",
+      "precio": 19.9,
+      "categoria": "Espuma limpiadora",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756478331522_VInoperfect - espuma micropeeling.png"
+    },
+    {
+      "nombre": "Sun Secure - Leche Aftersun 200ml",
+      "descripcion": "Tratamiento hidratante calmante, multireparador y apto para toda la familia.",
+      "precio": 18.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756231505908_sun secure leche after sun.png"
+    },
+    {
+      "nombre": "Vinoperfect - Sérum Resplandor Antimanchas 30ml",
+      "descripcion": "Resplandor, Antimanchas. Todo tipo de pieles.\nCorrige las manchas, previene su aparición y proporciona luminosidad al cutis. Actúa sobre todo tipo de manchas (solares, acné, embarazo, edad) y es adecuado para todo tipo de pieles, incluso las más sensibles.",
+      "precio": 47.9,
+      "categoria": "Sérum antimanchas",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756477000374_Vinoperfect - serum peq.png"
+    },
+    {
+      "nombre": "Physiopure - Gel espuma limpiadora",
+      "descripcion": "Productos limpiadores y desmaquillantes que oxigenan la piel",
+      "precio": 18,
+      "categoria": "Crema de día hidratación",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756198578388_HIDRATACIÓN Y PIELES SENSIBLES. PIEL SECA --- VinoHydra - Crema Hidratación Intensa. 19.90.png"
+    },
+    {
+      "nombre": "Sun Secure - Fluido Antiedad SPF50+",
+      "descripcion": "Protección solar que combina una protección dermatológica de amplio espectro y UVA reforzada con ingredientes antienvejecimiento para suavizar las finas líneas y las arrugas, corregir las manchas oscuras y reafirmar la piel. Sin Perfume.",
+      "precio": 28.9,
+      "categoria": "Protección solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756203035637_Sun secure fluido antiedad.png"
+    },
+    {
+      "nombre": "NHCO - AminoSkin CelluOff",
+      "descripcion": "Caderas – Piernas – Glúteos.\nNHCO Nutrition® ha desarrollado AminoSkin CelluOff mañana y tarde para ayudar a estilizar la figura, especialmente en las caderas, los muslos o piernas y los glúteos.\n\nAminoSkin CelluOff Mañana contiene 3 complejos:\n\nEl complejo Leptopriv: a base de L-tirosina, un aminoácido esencial, y cromo que contribuye al metabolismo normal de los macronutrientes.\nEl complejo TGC 550 combina guaraná, que ayuda a combatir los hoyuelos típicos de la piel de naranja y contribuye al metabolismo normal de las grasas, y té verde.\nEl complejo Cellulase 7P es una combinación exclusiva de 7 plantas, entre las que se encuentran el diente de león y la vid roja.\nAminoSkin CelluOff Tarde está compuesto por CLA 1000, una de las formas más concentradas del ingrediente activo derivado del aceite de cártamo: el ácido linoleico conjugado.\n\nSe recomienda combinar el consumo de AminoSkin CelluOff con medidas higiénico-dietéticas como la actividad física regular y una dieta equilibrada.",
+      "precio": 37.9,
+      "categoria": "Belleza - Piel",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756375097068_Captura de pantalla 2025-08-28 115543.png"
+    },
+    {
+      "nombre": "Spirial - Desodorante Spray Vegetal 75ml",
+      "descripcion": "Desodorante en spray sin aluminio, antihumedad, antiolor, eficaz durante 24h. Para todo tipo de pieles de sudoración normal a excesiva.",
+      "precio": 12.9,
+      "categoria": "Desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756282225209_Spirial - Desodorante spray vegetal 75ml.png"
+    },
+    {
+      "nombre": "NHCO - Ferrum",
+      "descripcion": "Amino-quelado. \nEl hierro es un mineral esencial para el cuerpo, alguna de sus funciones más importantes es que contribuye:\n\nAl desarrollo cognitivo normal de los niños.\nA la formación normal de glóbulos rojos y hemoglobina.\nA la función cognitiva normal.\nAl metabolismo productor de energía normal.\nAl transporte normal de oxígeno en el cuerpo.\nAl funcionamiento normal del sistema inmunitario.\nA la reducción del cansancio y la fatiga.",
+      "precio": 15.9,
+      "categoria": "Minerales - Bienestar femenino",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374230181_Captura de pantalla 2025-08-28 114041.png"
+    },
+    {
+      "nombre": "Physiopure - Gel espuma",
+      "descripcion": "Limpia y purifica todo tipo de pieles, incluso las sensibles, sin resecarlas, gracias a su gel que se transforma en una espuma cremosa y elimina las impurezas, la contaminación y todos los restos de maquillaje, incluso el maquillaje resistente al agua.",
+      "precio": 18.9,
+      "categoria": "Gel espumoso limpiador",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756198993369_Physiopure - Gel espuma - Productos limpiadores y desmaquillantes que oxigenan la piel - 18,90e.png"
+    },
+    {
+      "nombre": "Resveratrol-Lift - Crema Tisana de Noche con Resveratrol, Alternativa al Retinol 50ml",
+      "descripcion": "Antiarrugas, firmeza. Todo tipo de pieles.\nAlisa las arrugas durante la noche dejando unos rasgos descansados, una piel más firme y un cutis más luminoso al despertar. El colágeno de origen vegetal, asociado a una patente antiedad exclusiva (Resveratrol de vid, ácidos hialurónicos y booster de colágeno vegano) para estimular los 3 tipos de colágeno.",
+      "precio": 47.9,
+      "categoria": "Crema reafirmante",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756483997073_Resveratrol - crema de noche.png"
+    },
+    {
+      "nombre": "GSE Tussive Sed",
+      "descripcion": "Tos seca. GSE TUSSIVE SED es un complemento alimenticio a base de extracto de semillas de Pomelo, Castaño, Espliego, Marrubio y Amapola. El extracto de semillas de Pomelo puede contribuir a mantener el equilibrio microbiano del organismo. El Espliego contribuye a la relajación.",
+      "precio": 14.9,
+      "categoria": "Jarabe",
+      "marca": "Prodeco Pharma.",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756462476562_Captura de pantalla 2025-08-29 121244.png"
+    },
+    {
+      "nombre": "Sun Secure - Leche crepitante SPF50+",
+      "descripcion": "Muy alta protección solar en formato bruma de leche fresca, ligera y ultra funcional que crepita sobre la piel.",
+      "precio": 27.5,
+      "categoria": "Protector solar",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756229776958_sun secure - leche crepitante SPF50.png"
+    },
+    {
+      "nombre": "Cepillo interdental Interprox Angular Plus Conical",
+      "descripcion": "Interprox® Plus Conical ha sido especialmente diseñado para eliminar el biofilm oral (placa bacteriana) acumulado en los espacios interdentales. El tamaño de su cabeza cónica se adapta a los espacios interdentales medianos. (Tamaño: PHD = 1.7)",
+      "precio": 6.5,
+      "categoria": "Cepillo de dientes",
+      "marca": "Interprox",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769110505873_2G_conical-864x1536.webp"
+    },
+    {
+      "nombre": "Superlativa - Skin Repair - Muse",
+      "descripcion": "Retrasa el envejecimiento de la piel.\n\nSkin Repair te ayuda a frenar el envejecimiento prematuro de la piel, gracias a su fórmula a base de extractos de plantas que ayudan a la regeneración natural de la piel y a la síntesis de colágeno.\n\nBeneficios:\n- Retrasa el envejecimiento\n- Produce colágeno\n- Combate efectos del sol\n- Potencia el crecimiento del cabello y uñas",
+      "precio": 29.9,
+      "categoria": "Cuidado de la piel",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756376822075_Superlativa Skin repair.png"
+    },
+    {
+      "nombre": "Spirial - Desodorante antitranspirante extremo 20ml",
+      "descripcion": "El tratamiento antitranspirante intensivo, eficaz desde el primer uso, regula la transpiración excesiva a extrema (estrés, humedad, deporte, toma de medicamentos...). Absorbe la humedad y combate los malos olores. Una fórmula de muy alta tolerancia que respeta las pieles sensibles.",
+      "precio": 14.9,
+      "categoria": "Desodorante antitranspirante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756283420001_Spirial - antitranspirante extremo.png"
+    },
+    {
+      "nombre": "NHCO - AminoMemory",
+      "descripcion": "Memoria salud cerebral. \nFórmula de Mañana que contiene Memophenol, ingrediente patentado, combinado con el aminoácido L-tirosina, bacopa que podría tener un efecto positivo en la salud cerebral y ayuda a la función cognitiva y a la memoria y vitaminas B1, B3 y B12 que contribuyen al normal funcionamiento del sistema nervioso.\nFórmula de Tarde que contiene omega-3 incluyendo DHA que ayuda a mantener el normal funcionamiento del cerebro.",
+      "precio": 27.9,
+      "categoria": "Salud cerebral.",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756286388815_Captura de pantalla 2025-08-27 111438.png"
+    },
+    {
+      "nombre": "NHCO - ComplexTeen",
+      "descripcion": "15 Nutrientes esenciales. Adolescentes a partir de 10 años. \nContribuye al equilibrio nutricional con una ingesta óptima de 11 vitaminas, incluida la vitamina C de origen natural y 4 minerales específicos, incluido el hierro.\nCombinación innovadora de 5 nucleótidos.",
+      "precio": 17.9,
+      "categoria": "Vitalidad",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756285139310_Captura de pantalla 2025-08-27 105631.png"
+    },
+    {
+      "nombre": "NHCO - AminoSatyl",
+      "descripcion": "Saciedad. Control de peso. Innovadora fórmula para el control de peso que combina péptidos patentados con aminoácidos específicos. También contiene algarroba que favorece el control de peso actuando sobre la sensación de saciedad y, por tanto, sobre la reducción del apetito. Completa la fórmula una mezcla única y concentrada de probióticos, con 3 cepas de lactobacilos.",
+      "precio": 28.89,
+      "categoria": "Digestión y nutrición",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373358684_Captura de pantalla 2025-08-28 112744.png"
+    },
+    {
+      "nombre": "Premier Cru - La Crema con Patente Longevidad + Filler Redensificante Natural 50ml",
+      "descripcion": "Antiedad Global. Todo tipo de pieles.\nCorrige todos los marcadores de la edad: arrugas, manchas, volumen. Reforzada con una patente de longevidad exclusiva y con un filler redensificante natural, reactiva los mecanismos de juventud y aumenta el rendimiento celular de la piel.",
+      "precio": 89.9,
+      "categoria": "Crema antiedad",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756484345520_Premier Cru crema.png"
+    },
+    {
+      "nombre": "Sensifine - Bálsamo nutritivo 40ml",
+      "descripcion": "Pieles sensibles, reactivas e intolerantes.\nCon más de 10 activos calmantes e hidratantes para las pieles más frágiles. Suavidad, hidratación continua y confort.",
+      "precio": 21.5,
+      "categoria": "Crema nutritiva",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756374655152_Sensifine - Bálsamo nutritivo.png"
+    },
+    {
+      "nombre": "BE LEVELS - Creatina",
+      "descripcion": "Fórmula única a base de creatina de máxima pureza (Creapure) con minerales y encimas digestivas, ideal para potenciar la fuerza, acelerar la recuperación y favorecer el desarrollo muscular, mientras apoya la función cognitiva. Ideal para personas que quieren mejorar el rendimiento deportivo, rendimiento mental y personas en condiciones de depresión, sarcopenia o dinapenia.",
+      "precio": 34.9,
+      "categoria": "Polvo",
+      "marca": "BE LEVELS",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1787764469475_Belevels 31030.png"
+    },
+    {
+      "nombre": "Spirial - Crema desodorante 50ml",
+      "descripcion": "Crema desodorante para todo el cuerpo y todo tipo de pieles. REgula eficazmente la transpiración intensa con un efecto prolongado contra los picos de sudoración. Acabado seco.",
+      "precio": 15.5,
+      "categoria": "Desodorante",
+      "marca": "SVR",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756281148410_Spirial - Crema desodorante.png"
+    },
+    {
+      "nombre": "Resveratrol - Tratamiento Lifting Ojos con Resveratrol, Alternativa al Retinol 15ml",
+      "descripcion": "Antiarrugas, firmeza. Todo tipo de pieles.\nReduce todo tipo de bolsas y ojeras y tensa los párpados. Enriquecido con extracto de quinoa, biopolímeros alisantes y péptidos tensores, su fórmula ayuda a luchar contra los signos de fatiga para lucir una mirada visiblemente más joven y más fresca.\nEl colágeno de origen vegetal, asociado a una patente antiedad exclusiva (Resveratrol de vid, ácidos hialurónicos y booster de colágeno vegano) para estimular los 3 tipos de colágeno.",
+      "precio": 39.9,
+      "categoria": "Contorno de ojos reafirmante",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756484124169_Resveratrol contorno.png"
+    },
+    {
+      "nombre": "Seda dental Vitis con cera",
+      "descripcion": "VITIS seda dental con cera reduce eficazmente la placa bacteriana del espacio interproximal y bajo la línea de las encías previniendo la aparición de caries, gingivitis y enfermedad periodontal.\nAlcanza las zonas difíciles de acceder con el cepillo.\nFácil penetración en los espacios interproximales: Las microceras que contiene la cera facilitan su deslizamiento por los espacios más estrechos, previniendo dañar los tejidos blandos.\nIdeal para adquirir el hábito de uso de la seda.",
+      "precio": 4.95,
+      "categoria": "Cepillo de dientes",
+      "marca": "Vitis",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1769109085575_Seda-amarillo.webp"
+    },
+    {
+      "nombre": "NHCO - AminoTriveplan",
+      "descripcion": "Vientre – 3 Acciones. Diseñado específicamente para ayudar a recuperar un vientre más firme, AminoTriveplan contiene 18 ingredientes activos, incluidos aminoácidos y plantas como el extracto de guaraná, que ayuda al control del peso.",
+      "precio": 28.9,
+      "categoria": "Digestión y nutrición",
+      "marca": "NHCO",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756373477937_Captura de pantalla 2025-08-28 112957.png"
+    },
+    {
+      "nombre": "Vinopure - Sérum con Acido Salicílico Anti-imperfecciones 30ml",
+      "descripcion": "Para pieles con tendencia acneica. \nReduce todo tipo de imperfecciones (granos, poros, puntos negros) sin efecto rebote y preservando la barrera cutánea. Desincrusta y minimiza los poros y afina la textura de la piel. Formulado con ingredientes de origen natural, entre ellos 6 aceites esenciales purificantes. Mejora visiblemente la calidad de las pieles con tendencia acneica y devuelve una luminosidad sana, sin brillos.",
+      "precio": 28.5,
+      "categoria": "Sérum",
+      "marca": "Caudalie",
+      "imagen": "https://cdn.jsdelivr.net/gh/ernestoContreras04/fotosFarmacia/1756380900562_VINOPURE - serum salicilico.png"
+    }
+  ]
+}

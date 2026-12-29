@@ -23,12 +23,6 @@
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-@property --hole {
-  syntax: "<percentage>";
-  inherits: false;
-  initial-value: 0%;
-}
-
 @layer base {
 /* ---------- Base ---------- */
 
@@ -290,113 +284,6 @@ a {
   background-size: 100% 1.5px;
 }
 
-}
-
-/* ---------- Hero: sheet, burst, stamp ---------- */
-
-.hero-sheet {
-  transform: rotate(-14deg);
-  @media (prefers-reduced-motion: no-preference) {
-    animation: sheet-in 1100ms var(--ease-out-expo) both;
-  }
-}
-
-@keyframes sheet-in {
-  from {
-    opacity: 0;
-    transform: translate(10%, 8%) rotate(-8deg);
-  }
-}
-
-.burst-cover {
-  display: none;
-  @media (prefers-reduced-motion: no-preference) {
-    display: block;
-    animation: burst 900ms var(--ease-out-expo) 520ms both;
-  }
-}
-
-@keyframes burst {
-  0% {
-    --hole: 0%;
-    opacity: 1;
-  }
-  20% {
-    --hole: 6%;
-    opacity: 1;
-  }
-  100% {
-    --hole: 140%;
-    opacity: 0;
-    visibility: hidden;
-  }
-}
-
-.burst-mask {
-  mask-image: radial-gradient(circle at 50% 55%, transparent var(--hole), #000 calc(var(--hole) + 0.5%));
-}
-
-.shard {
-  display: none;
-  @media (prefers-reduced-motion: no-preference) {
-    display: block;
-    animation: shard 900ms var(--ease-out-expo) 600ms both;
-  }
-}
-
-@keyframes shard {
-  0% {
-    opacity: 0;
-    transform: translate(-50%, -50%) rotate(0deg) scale(0.4);
-  }
-  12% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(var(--rot)) scale(1);
-  }
-}
-
-.rise-in {
-  @media (prefers-reduced-motion: no-preference) {
-    animation: rise 800ms var(--ease-out-expo) both;
-    animation-delay: var(--d, 0ms);
-  }
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-}
-
-.stamp-hit {
-  @media (prefers-reduced-motion: no-preference) {
-    animation: stamp-hit 520ms var(--ease-out-expo) 1250ms both;
-  }
-}
-
-@keyframes stamp-hit {
-  0% {
-    opacity: 0;
-    transform: scale(1.35) rotate(-4deg);
-  }
-  60% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-[data-settled] :is(.burst-cover, .shard) {
-  display: none;
-}
-[data-settled] :is(.rise-in, .stamp-hit, .hero-sheet) {
-  animation: none;
 }
 
 /* ---------- Scroll-driven moments (static fallback when unsupported) ---------- */

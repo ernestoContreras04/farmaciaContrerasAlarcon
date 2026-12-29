@@ -1,18 +1,35 @@
 'use client';
 
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { useCart } from '@/context/CartContext';
-import Picto, { WhatsAppGlyph } from '@/components/ui/Picto';
+import { useRouter } from 'next/navigation';
+import { useCart, CartItem } from '@/context/CartContext';
+import Picto from '@/components/ui/Picto';
 
 const price = (n: number) => n.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' });
 
 export default function CartDrawer() {
-  const { cart, isCartOpen, setIsCartOpen, updateQuantity, removeFromCart, cartTotal, cartCount } = useCart();
+  const { cart, isCartOpen, setIsCartOpen, updateQuantity, removeFromCart, clearCart, replaceCart, cartTotal, cartCount } = useCart();
   const WHATSAPP_NUMBER = "+34636363611";
+  const router = useRouter();
   const drawerRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  // Copy of the cart saved when the order goes out, so it can be restored if something is missed.
+  const [lastCart, setLastCart] = useState<CartItem[] | null>(null);
+  const [nota, setNota] = useState('');
+  const [enviando, setEnviando] = useState(false);
+  const [errorPedido, setErrorPedido] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!isCartOpen) return;
+    try {
+      const raw = localStorage.getItem('farmaciaCartLast');
+      setLastCart(raw ? (JSON.parse(raw) as CartItem[]) : null);
+    } catch {
+      setLastCart(null);
+    }
+  }, [isCartOpen]);
 
   // Modal behaviour: focus the drawer, close on Escape, keep Tab inside, restore focus on close.
   useEffect(() => {
@@ -37,20 +54,37 @@ export default function CartDrawer() {
 
   if (!isCartOpen) return null;
 
-  const handleCheckout = () => {
-    if (cart.length === 0) return;
+  const handleConfirm = async () => {
+    if (cart.length === 0 || enviando) return;
+    setEnviando(true);
+    setErrorPedido(null);
+    try {
+      // Firebase solo se carga al confirmar el pedido, para no aligerar el resto de la web.
+      const { crearPedido } = await import('@/lib/orders');
+      const id = await crearPedido(cart, nota);
+      localStorage.setItem('farmaciaCartLast', JSON.stringify(cart));
+      setLastCart(cart);
+      clearCart();
+      setNota('');
+      setIsCartOpen(false);
+      router.push(`/pedido/${id}`);
+    } catch (e) {
+      console.error('Error al confirmar el pedido', e);
+      setErrorPedido('No se pudo confirmar el pedido. Inténtalo de nuevo o escríbenos por WhatsApp.');
+    } finally {
+      setEnviando(false);
+    }
+  };
 
-    let message = "👋 ¡Hola! Me gustaría hacer el siguiente pedido para Click & Collect:\n\n";
-    cart.forEach(item => {
-      message += `- ${item.quantity}x ${item.nombre} (€${item.precio.toFixed(2)})\n`;
-    });
-    message += `\n*Total: €${cartTotal.toFixed(2)}*\n\n`;
-    message += "¿Me confirmáis cuándo puedo pasar a recogerlo? ¡Gracias!";
+  const dudasUrl = `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, '')}?text=${encodeURIComponent('Hola, tengo una duda sobre un pedido: ')}`;
 
-    const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g,'')}?text=${encodedMessage}`;
+  const lastUnits = lastCart ? lastCart.reduce((n, i) => n + i.quantity, 0) : 0;
 
-    window.open(whatsappUrl, '_blank');
+  const restoreLastCart = () => {
+    if (!lastCart) return;
+    replaceCart(lastCart);
+    localStorage.removeItem('farmaciaCartLast');
+    setLastCart(null);
   };
 
   return (
@@ -104,7 +138,16 @@ export default function CartDrawer() {
                 Tu cesta está vacía
               </p>
               <p className="mt-2 max-w-[30ch] text-ink-soft">Añade productos del catálogo y te los preparamos para recoger.</p>
-              <Link href="/catalogo" onClick={() => setIsCartOpen(false)} className="btn-signal mt-7">
+              {lastUnits > 0 && (
+                <button type="button" onClick={restoreLastCart} className="btn-signal mt-7">
+                  Restaurar la última cesta ({lastUnits} {lastUnits === 1 ? 'producto' : 'productos'})
+                </button>
+              )}
+              <Link
+                href="/catalogo"
+                onClick={() => setIsCartOpen(false)}
+                className={lastCart && lastCart.length > 0 ? 'link-draw mt-4 font-bold text-carton' : 'btn-signal mt-7'}
+              >
                 Ir al catálogo
               </Link>
             </div>
@@ -183,12 +226,29 @@ export default function CartDrawer() {
               </span>
             </div>
 
-            <button type="button" onClick={handleCheckout} className="btn-signal w-full text-lg">
-              <WhatsAppGlyph className="h-6 w-6" />
-              Enviar pedido por WhatsApp
+            <label className="mb-4 block">
+              <span className="mb-1.5 block text-sm font-bold text-ink">Alguna indicación (opcional)</span>
+              <textarea
+                value={nota}
+                onChange={e => setNota(e.target.value)}
+                rows={2}
+                maxLength={300}
+                placeholder="Ej.: paso a recogerlo por la tarde"
+                className="w-full rounded-2xl border-2 border-ink/15 bg-white px-4 py-3 text-ink placeholder:text-ink-soft/60 focus:border-carton focus:outline-none"
+              />
+            </label>
+
+            <button type="button" onClick={handleConfirm} disabled={enviando} className="btn-signal w-full text-lg disabled:cursor-not-allowed disabled:opacity-60">
+              {enviando ? 'Confirmando…' : 'Confirmar pedido'}
             </button>
+            {errorPedido && (
+              <p role="alert" className="mt-3 text-sm font-bold text-alert">{errorPedido}</p>
+            )}
             <p className="mt-3 text-center text-sm text-ink-soft">
-              Prepararemos tu pedido para que pases a recogerlo.
+              Prepararemos tu pedido para que pases a recogerlo.{' '}
+              <a href={dudasUrl} target="_blank" rel="noopener noreferrer" className="link-draw font-bold text-carton">
+                ¿Dudas? Escríbenos
+              </a>
             </p>
           </div>
         )}

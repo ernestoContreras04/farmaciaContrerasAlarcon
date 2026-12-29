@@ -29,7 +29,7 @@ const doto = Doto({
 export const metadata: Metadata = {
   title: "Farmacia en Argüelles, Madrid | Contreras Alarcón",
   description:
-    "Farmacia familiar en Argüelles (Madrid). Haz tu pedido en el catálogo, envíalo por WhatsApp y recógelo en la farmacia. L–V 9:00–21:00, sábado 9:30–14:00.",
+    "Farmacia familiar en Argüelles (Madrid). Haz tu pedido en el catálogo, confírmalo online y recógelo en la farmacia. L–V 9:00–21:00, sábado 9:30–14:00.",
 };
 
 export const viewport: Viewport = {
@@ -42,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className={`${archivo.variable} ${atkinson.variable} ${doto.variable}`}>
+    <html lang="es" data-scroll-behavior="smooth" className={`${archivo.variable} ${atkinson.variable} ${doto.variable}`}>
       <body className="antialiased flex flex-col min-h-screen">
         <CartProvider>
           <a

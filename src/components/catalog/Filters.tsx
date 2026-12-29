@@ -52,7 +52,7 @@ export default function Filters({
         onClick={() => setOpen(o => !o)}
         className="btn-signal btn-sm w-full lg:hidden"
       >
-        {open ? 'Ocultar filtros' : `Filtrar por categoría y marca${active ? ` (${active})` : ''}`}
+        {open ? 'Ocultar filtros' : `Filtrar por marca y tipo${active ? ` (${active})` : ''}`}
       </button>
 
       <div id="filtros" className={`${open ? 'mt-4 block' : 'hidden'} lg:mt-0 lg:block`}>
@@ -66,7 +66,27 @@ export default function Filters({
         </div>
 
         <fieldset className="mt-4">
-          <legend className="font-bold text-ink">Categoría</legend>
+          <legend className="font-bold text-ink">{scope ? `Marca en ${scope}` : 'Marca'}</legend>
+          <ul className="mt-1">
+            {brands.map(b => (
+              <li key={b.key}>
+                <label className={row}>
+                  <input
+                    type="checkbox"
+                    checked={selectedBrands.includes(b.key)}
+                    onChange={() => onToggleBrand(b.key)}
+                    className="h-5 w-5 accent-carton"
+                  />
+                  <span className="flex-1">{b.label}</span>
+                  <span className="text-sm text-ink-soft">({b.count})</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+
+        <fieldset className="mt-6">
+          <legend className="font-bold text-ink">Tipo de producto</legend>
           <ul className="mt-1">
             <li>
               <label className={row}>
@@ -126,26 +146,6 @@ export default function Filters({
                     ))}
                   </ul>
                 )}
-              </li>
-            ))}
-          </ul>
-        </fieldset>
-
-        <fieldset className="mt-6">
-          <legend className="font-bold text-ink">{scope ? `Marca en ${scope}` : 'Marca'}</legend>
-          <ul className="mt-1">
-            {brands.map(b => (
-              <li key={b.key}>
-                <label className={row}>
-                  <input
-                    type="checkbox"
-                    checked={selectedBrands.includes(b.key)}
-                    onChange={() => onToggleBrand(b.key)}
-                    className="h-5 w-5 accent-carton"
-                  />
-                  <span className="flex-1">{b.label}</span>
-                  <span className="text-sm text-ink-soft">({b.count})</span>
-                </label>
               </li>
             ))}
           </ul>

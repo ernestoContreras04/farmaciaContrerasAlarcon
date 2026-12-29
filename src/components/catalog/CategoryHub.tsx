@@ -29,7 +29,8 @@ export default function CategoryHub({ families, brands, loading, onFamily, onSub
       {brands.length > 0 && (
         <div className="flex items-center gap-4">
           <h2 className="stamp shrink-0 text-[1.05rem] text-carton">Marcas</h2>
-          <ul className="-mx-1 flex min-w-0 gap-2 overflow-x-auto px-1 pb-2">
+          {/* pt-1 -mt-1: headroom so .chip:hover (translateY(-1px)) is not clipped by the overflow container; net layout unchanged */}
+          <ul className="-mx-1 -mt-1 flex min-w-0 gap-2 overflow-x-auto px-1 pt-1 pb-2">
             {brands.map(b => (
               <li key={b.key} className="shrink-0">
                 <button type="button" onClick={() => onBrand(b.key)} className="chip whitespace-nowrap">

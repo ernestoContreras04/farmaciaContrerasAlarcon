@@ -19,18 +19,29 @@ function spread(list: Item[], n: number) {
   return out;
 }
 
-function Products({ list, quantities }: { list: Item[]; quantities: Map<string, number> }) {
+interface OpenState {
+  openName: string | null;
+  onToggle: (name: string) => void;
+}
+
+function Products({ list, quantities, openName, onToggle }: { list: Item[]; quantities: Map<string, number> } & OpenState) {
   return (
     <ul className={GRID}>
       {list.map((p, i) => (
-        <ProductPocket key={`${p.nombre}-${i}`} product={p} quantity={quantities.get(p.nombre) ?? 0} />
+        <ProductPocket
+          key={`${p.nombre}-${i}`}
+          product={p}
+          quantity={quantities.get(p.nombre) ?? 0}
+          open={openName === p.nombre}
+          onToggle={() => onToggle(p.nombre)}
+        />
       ))}
     </ul>
   );
 }
 
 // One block per family: a few products and a "see all" link.
-function FamilyRows({ items, quantities, n, onFamily }: { items: Item[]; quantities: Map<string, number>; n: number; onFamily: (family: string) => void }) {
+function FamilyRows({ items, quantities, n, onFamily, openName, onToggle }: { items: Item[]; quantities: Map<string, number>; n: number; onFamily: (family: string) => void } & OpenState) {
   return (
     <div className="mt-14 space-y-12">
       {FAMILY_ORDER.map(fam => {
@@ -44,7 +55,7 @@ function FamilyRows({ items, quantities, n, onFamily }: { items: Item[]; quantit
                 Ver todo ({own.length}) →
               </button>
             </div>
-            <Products list={spread(own, n)} quantities={quantities} />
+            <Products list={spread(own, n)} quantities={quantities} openName={openName} onToggle={onToggle} />
           </section>
         );
       })}
@@ -56,7 +67,7 @@ function FamilyRows({ items, quantities, n, onFamily }: { items: Item[]; quantit
 function OrderSteps() {
   const steps = [
     ['1', 'Elige', 'Busca por nombre, marca o categoría y añade a la cesta.'],
-    ['2', 'Empaquetamos', 'Envías la cesta por WhatsApp y preparamos tu pedido.'],
+    ['2', 'Empaquetamos', 'Confirmas la cesta en la web y preparamos tu pedido.'],
     ['3', 'Recoge', 'Pasa por Sta. Cruz de Marcenado, 30, a dos pasos del metro Argüelles.'],
   ];
   return (
@@ -94,14 +105,16 @@ export default function HubExtras({
   items,
   quantities,
   onFamily,
+  openName,
+  onToggle,
 }: {
   items: Item[];
   quantities: Map<string, number>;
   onFamily: (family: string) => void;
-}) {
+} & OpenState) {
   return (
     <>
-      <FamilyRows items={items} quantities={quantities} n={4} onFamily={onFamily} />
+      <FamilyRows items={items} quantities={quantities} n={4} onFamily={onFamily} openName={openName} onToggle={onToggle} />
       <OrderSteps />
     </>
   );

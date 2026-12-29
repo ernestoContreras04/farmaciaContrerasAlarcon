@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import Picto from '@/components/ui/Picto';
+import Picto, { WhatsAppGlyph } from '@/components/ui/Picto';
 
 // Brand names set as type seals printed on the foil (not their logos).
 const BRANDS = [
@@ -23,9 +23,21 @@ export default function Brands() {
             Marcas en nuestras estanterías
           </h2>
           <p className="mt-6 max-w-[42ch] text-lg text-mint">
-            Dermofarmacia, aromaterapia, cosmética coreana y suplementación de laboratorios que conocemos bien, para
+            Dermofarmacia, aromaterapia, botiquín y suplementación con laboratorios que conocemos bien, para
             recomendarte con criterio.
           </p>
+          <p className="mt-4 max-w-[42ch] text-lg font-bold text-white">
+            ¿Buscas una marca que no ves aquí? También la conseguimos.
+          </p>
+          <a
+            href={`https://wa.me/34636363611?text=${encodeURIComponent('Hola, busco una marca que no veo en la web: ')}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 flex w-fit items-center gap-2 text-lg font-bold text-white underline decoration-2 underline-offset-4 hover:text-mint"
+          >
+            <WhatsAppGlyph className="h-6 w-6" />
+            Escríbenos por WhatsApp
+          </a>
           <Link href="/catalogo" className="btn-quiet mt-8 text-white hover:bg-white hover:text-carton-deep">
             Ver productos en el catálogo
             <Picto name="flecha" className="h-5 w-5" strokeWidth={2.25} />
