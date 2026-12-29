@@ -33,7 +33,7 @@ El valor real no es «un twin de WhatsApp» (descartado), sino: (a) cero fricci�
 ## Approaches
 **Elegida: Firestore (desde el cliente) + IDs no adivinables.**
 - El cliente escribe el pedido directamente en Firestore (reglas que validan los campos).
-- Cada pedido tiene un ID largo aleatorio; el QR apunta a `/pedido/{id}`.
+- Cada pedido tiene un ID largo aleatorio; el QR del cliente apunta a `/pedidos/{id}`, la vista de entrega del personal (con contraseña); `/pedido/{id}` es la página pública del cliente.
 - «Mis pedidos» guarda los IDs en localStorage y lee cada pedido de Firestore por ID.
 - Pros: aprovecha el Firebase existente, coste cero, sin servidor que mantener, prepara el terreno para el panel (fase 2) y para tiempo real.
 - Contra: hay que activar Firestore; las reglas deben validar para evitar pedidos basura.

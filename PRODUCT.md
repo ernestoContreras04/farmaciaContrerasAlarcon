@@ -40,7 +40,7 @@ Name "Farmacia Contreras Alarcón" and the existing logo (cross with "CA" monogr
 
 ## Evidence on Hand
 
-- Three real Google reviews in `src/app/page.tsx` (Lucia, Mani, Sebas Cañadilla). Three more slots are placeholders with bracketed text: never render those.
+- Five real Google reviews in `src/components/home/Reviews.tsx` (Lucia, Mani, sebas cañadilla gallego, Lidia Lopez Segovia, L), copied verbatim from the Google widget on farmaciacontrerasalarcon.com. The other testimonials on that site are not from Google: do not use them as reviews.
 - Two real photos: `public/farmacia-arguelles.jpg` (Paula and José María) and `public/farmacia-en-arguelles.jpg` (shelves).
 - Real product photos via the catalogue API and `public/fotosCatalogo/`.
 - No rating average, review count, awards, years in business or discounts are on record: do not invent them.

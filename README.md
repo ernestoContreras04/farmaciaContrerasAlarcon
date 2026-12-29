@@ -20,6 +20,14 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Probar el QR de entrega desde un móvil
+
+1. Conecta el ordenador y el móvil a la misma red Wi-Fi (sin VPN ni red de invitados) y ejecuta `npm run dev`.
+2. En el ordenador, abre un pedido en `http://localhost:3000/pedido/{id}` (o confirma uno nuevo). Su QR codifica `http://{IP del ordenador}:3000/pedidos/{id}`.
+3. Escanéalo con la cámara del móvil, entra con la contraseña del panel y pulsa «Marcar como entregado».
+
+`next.config.ts` detecta la IP al arrancar; si cambias de red, reinicia `npm run dev`. En producción el QR usa el dominio HTTPS desde el que se abre la web.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

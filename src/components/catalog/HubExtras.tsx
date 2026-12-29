@@ -63,44 +63,6 @@ function FamilyRows({ items, quantities, n, onFamily, openName, onToggle }: { it
   );
 }
 
-// E: how to order, opening hours and WhatsApp.
-function OrderSteps() {
-  const steps = [
-    ['1', 'Elige', 'Busca por nombre, marca o categoría y añade a la cesta.'],
-    ['2', 'Empaquetamos', 'Confirmas la cesta en la web y preparamos tu pedido.'],
-    ['3', 'Recoge', 'Pasa por Sta. Cruz de Marcenado, 30, a dos pasos del metro Argüelles.'],
-  ];
-  return (
-    <section aria-labelledby="como-pedir" className="mt-16 rounded-[32px] border-2 border-ink/15 bg-white p-6 md:p-8">
-      <h2 id="como-pedir" className="text-[clamp(1.75rem,3vw,2.5rem)] text-carton">
-        Pide online, recoge en la farmacia
-      </h2>
-      <ol className="mt-6 grid gap-6 md:grid-cols-3">
-        {steps.map(([n, title, text]) => (
-          <li key={n} className="flex gap-4">
-            <span className="stamp text-4xl text-carton" aria-hidden="true">{n}</span>
-            <div>
-              <h3 className="text-2xl text-ink">
-                <span className="sr-only">Paso {n}: </span>
-                {title}
-              </h3>
-              <p className="mt-1 text-ink-soft">{text}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
-      <div className="mt-8 flex flex-col gap-4 border-t-2 border-dashed border-ink/20 pt-6 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-ink">
-          <span className="font-bold">Horario:</span> lunes a viernes, 9:00–21:00 · sábado, 9:30–14:00
-        </p>
-        <a href="https://wa.me/34636363611" target="_blank" rel="noopener noreferrer" className="btn-signal">
-          Escríbenos por WhatsApp
-        </a>
-      </div>
-    </section>
-  );
-}
-
 export default function HubExtras({
   items,
   quantities,
@@ -113,9 +75,6 @@ export default function HubExtras({
   onFamily: (family: string) => void;
 } & OpenState) {
   return (
-    <>
-      <FamilyRows items={items} quantities={quantities} n={4} onFamily={onFamily} openName={openName} onToggle={onToggle} />
-      <OrderSteps />
-    </>
+    <FamilyRows items={items} quantities={quantities} n={4} onFamily={onFamily} openName={openName} onToggle={onToggle} />
   );
 }

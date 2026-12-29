@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import QRCode from 'qrcode';
 import { obtenerPedido, type Pedido, type EstadoPedido } from '@/lib/orders';
+import { urlEntrega } from '@/lib/urlEntrega';
 
 const price = (n: number) => n.toLocaleString('es-ES', { style: 'currency', currency: 'EUR' });
 
@@ -40,7 +41,7 @@ export default function PedidoPage() {
 
   useEffect(() => {
     if (estado !== 'ok' || !id) return;
-    QRCode.toDataURL(`${window.location.origin}/pedido/${id}`, { width: 480, margin: 1 })
+    QRCode.toDataURL(urlEntrega(id), { width: 480, margin: 1 })
       .then(setQr)
       .catch(() => setQr(''));
   }, [estado, id]);

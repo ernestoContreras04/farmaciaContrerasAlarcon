@@ -6,6 +6,7 @@ import { useCart, Product } from '@/context/CartContext';
 import ProductPocket from '@/components/catalog/ProductPocket';
 import CategoryHub from '@/components/catalog/CategoryHub';
 import HubExtras, { Item } from '@/components/catalog/HubExtras';
+import OrderSteps from '@/components/catalog/OrderSteps';
 import Picto from '@/components/ui/Picto';
 import Filters, { FacetOption } from '@/components/catalog/Filters';
 import { classify, facetKey, facetLabel, fold, slug, FAMILY_ORDER } from '@/lib/taxonomy';
@@ -383,6 +384,7 @@ export default function CatalogView() {
       {showHub ? (
         <>
         <div className="mx-auto max-w-[90rem] px-4 py-8 md:px-8 md:py-10">
+          <OrderSteps />
           <CategoryHub
             families={hubFamilies}
             brands={hubBrands}

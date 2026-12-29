@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import LoginPanel from '@/components/panel/LoginPanel';
-import QrPedido from '@/components/panel/QrPedido';
 import type { Pedido } from '@/lib/orders';
 import type { CitaResumen } from '@/lib/gcalendar';
 
@@ -48,7 +47,6 @@ export default function PanelPedidos() {
   const [pestana, setPestana] = useState<'pedidos' | 'citas'>('pedidos');
   const [citas, setCitas] = useState<CitaResumen[] | null>(null);
   const [error, setError] = useState('');
-  const [qrDe, setQrDe] = useState<PedidoPanel | null>(null);
 
   const cargar = useCallback(async () => {
     const res = await fetch('/api/pedidos');
@@ -236,11 +234,6 @@ export default function PanelPedidos() {
                     {p.nota && (
                       <p className="mt-2 rounded-xl bg-mint/50 p-2 text-xs text-ink-soft">Nota: {p.nota}</p>
                     )}
-                    {next && (
-                      <button type="button" onClick={() => setQrDe(p)} className="chip mt-3 w-full text-sm">
-                        Ver QR de entrega
-                      </button>
-                    )}
                     <div className="mt-3 flex gap-2">
                       {prev && (
                         <button
@@ -268,18 +261,6 @@ export default function PanelPedidos() {
           );
         })}
       </div>
-      )}
-
-      {qrDe && (
-        <QrPedido
-          id={qrDe.id}
-          numero={qrDe.numero}
-          onCerrar={() => {
-            setQrDe(null);
-            // Al volver del escaneo, refleja la entrega sin esperar al refresco de 30 s.
-            cargar();
-          }}
-        />
       )}
     </div>
   );

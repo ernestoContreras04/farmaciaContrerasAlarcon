@@ -82,6 +82,10 @@ export default function EntregarPedidoPage() {
         <h1 className={`mt-2 ${TITULO}`}>Inicia sesión</h1>
         <p className="mt-2 text-ink-soft">Al entrar verás el pedido que has escaneado.</p>
         <LoginPanel onEntrar={cargar} />
+        <p className="mt-6 text-center text-ink-soft">
+          ¿Eres cliente?{' '}
+          <Link href={`/pedido/${id}`} className="link-draw font-bold text-carton">Ver tu pedido</Link>
+        </p>
       </div>
     );
   }
@@ -94,7 +98,7 @@ export default function EntregarPedidoPage() {
         </h1>
         <p className="mt-3 text-ink-soft">
           {vista === 'no-encontrado'
-            ? 'Este pedido no existe o se ha borrado. Vuelve a escanear el QR desde el panel.'
+            ? 'Este pedido no existe o se ha borrado. Vuelve a escanear el QR del cliente.'
             : 'Comprueba la conexión e inténtalo de nuevo.'}
         </p>
         {vista === 'error' && (

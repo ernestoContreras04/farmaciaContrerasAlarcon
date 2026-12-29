@@ -12,11 +12,11 @@ export default function Header() {
           <Link href="/" className="hidden min-h-11 items-center rounded-full px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 lg:inline-flex">
             Inicio
           </Link>
-          <Link href="/#servicios" className="hidden min-h-11 items-center rounded-full px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 lg:inline-flex">
-            Servicios
-          </Link>
           <Link href="/#nosotros" className="hidden min-h-11 items-center rounded-full px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 lg:inline-flex">
             Conócenos
+          </Link>
+          <Link href="/#servicios" className="hidden min-h-11 items-center rounded-full px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 lg:inline-flex">
+            Servicios
           </Link>
           <Link href="/#contacto" className="hidden min-h-11 items-center rounded-full px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 lg:inline-flex">
             Contacto

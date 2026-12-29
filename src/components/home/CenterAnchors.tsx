@@ -2,7 +2,7 @@
 
 import { useLayoutEffect } from 'react';
 
-const IDS = ['dermofarmacia', 'servicios', 'nosotros', 'contacto'];
+const IDS = ['servicios', 'nosotros', 'contacto'];
 
 // Centra estas secciones bajo el navbar al llegar por su enlace. Solo ajusta scroll-margin-top,
 // así el salto lo siguen haciendo el navegador y Next (hash, atrás/adelante, movimiento reducido).
@@ -35,7 +35,9 @@ export default function CenterAnchors() {
     // Next no vuelve a hacer scroll si el enlace pulsado ya es la URL actual
     const onClick = (e: MouseEvent) => {
       const link = e.target instanceof Element && e.target.closest('a');
-      if (e.defaultPrevented && link && link.href === window.location.href) hashSection()?.scrollIntoView();
+      if (e.defaultPrevented && link && link.hash && link.href === window.location.href) {
+        document.getElementById(link.hash.slice(1))?.scrollIntoView();
+      }
     };
 
     update();
