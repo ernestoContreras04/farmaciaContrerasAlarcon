@@ -46,18 +46,45 @@ export interface DiaDisponible {
 let cachedCredencial: ServiceAccount | null | undefined;
 let cachedToken: { token: string; expiraEn: number } | null = null;
 
-// La credencial va en GCALENDAR_SERVICE_ACCOUNT (ruta al JSON) o, por defecto,
-// serviceAccount.json en la raíz del proyecto (mismo patrón que el panel de Firebase).
+// La credencial va en GCALENDAR_SERVICE_ACCOUNT: JSON completo (variable secreta
+// de Vercel) o ruta al archivo JSON (modo local). Sin la variable, se usa por
+// defecto serviceAccount.json en la raíz del proyecto (mismo patrón que el panel
+// de Firebase).
 function credencial(): ServiceAccount | null {
   if (cachedCredencial !== undefined) return cachedCredencial;
-  const ruta = process.env.GCALENDAR_SERVICE_ACCOUNT ?? path.join(process.cwd(), 'serviceAccount.json');
-  try {
-    const json = JSON.parse(readFileSync(ruta, 'utf8')) as ServiceAccount;
-    cachedCredencial = json.client_email && json.private_key ? json : null;
-  } catch {
-    cachedCredencial = null;
-  }
+  cachedCredencial = leerCredencial();
   return cachedCredencial;
+}
+
+function validarCredencial(json: unknown): ServiceAccount | null {
+  if (typeof json !== 'object' || json === null) return null;
+  const { client_email, private_key } = json as Partial<ServiceAccount>;
+  if (typeof client_email !== 'string' || typeof private_key !== 'string') return null;
+  if (!client_email || !private_key) return null;
+  return { client_email, private_key };
+}
+
+function leerCredencial(): ServiceAccount | null {
+  const valor = process.env.GCALENDAR_SERVICE_ACCOUNT?.trim();
+  if (valor) {
+    try {
+      const json = valor.startsWith('{')
+        ? JSON.parse(valor)
+        : JSON.parse(readFileSync(valor, 'utf8'));
+      const cred = validarCredencial(json);
+      // Los errores no incluyen el valor de la variable: contiene la clave privada.
+      if (!cred) console.error('GCALENDAR_SERVICE_ACCOUNT: el JSON no contiene client_email o private_key.');
+      return cred;
+    } catch {
+      console.error('GCALENDAR_SERVICE_ACCOUNT: no es un JSON válido ni una ruta a un JSON válido.');
+      return null;
+    }
+  }
+  try {
+    return validarCredencial(JSON.parse(readFileSync(path.join(process.cwd(), 'serviceAccount.json'), 'utf8')));
+  } catch {
+    return null; // Sin credencial local: las rutas devuelven 503.
+  }
 }
 
 // Fail-closed: sin calendario configurado no hay reserva; las rutas devuelven 503.

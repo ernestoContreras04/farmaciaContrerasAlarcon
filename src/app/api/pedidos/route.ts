@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
-import { adminDb, ESTADOS, panelAutenticado } from '@/lib/admin';
+import { adminDb, ESTADOS, ErrorCredencial, panelAutenticado } from '@/lib/admin';
+
+const SIN_CREDENCIAL = { error: 'El panel no está configurado: faltan credenciales de Firebase.' };
 
 export async function GET() {
   if (!(await panelAutenticado())) {
@@ -10,6 +12,9 @@ export async function GET() {
     return NextResponse.json({ pedidos: snap.docs.map(d => ({ ...d.data(), id: d.id })) });
   } catch (error) {
     console.error('Panel: error al leer pedidos', error);
+    if (error instanceof ErrorCredencial) {
+      return NextResponse.json(SIN_CREDENCIAL, { status: 503 });
+    }
     return NextResponse.json({ error: 'No se pudieron cargar los pedidos.' }, { status: 503 });
   }
 }
@@ -28,6 +33,9 @@ export async function PATCH(request: Request) {
     return NextResponse.json({ ok: true });
   } catch (error) {
     console.error('Panel: error al actualizar el pedido', error);
+    if (error instanceof ErrorCredencial) {
+      return NextResponse.json(SIN_CREDENCIAL, { status: 503 });
+    }
     return NextResponse.json({ error: 'No se pudo actualizar el pedido.' }, { status: 500 });
   }
 }
